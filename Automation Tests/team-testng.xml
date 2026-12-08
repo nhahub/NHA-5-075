@@ -1,0 +1,27 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="TFP Suite">
+  <test name="Customer portal (My Account)">
+    <classes>
+      <class name="Tests.MyAccountPortalTests"/>
+      <class name="Tests.AccountNavigationTests"/>
+      <class name="Tests.InvoiceDetailsTests"/>
+      <class name="Tests.OrderTests"/>
+      <class name="Tests.AddressAndNewsletterTests"/>
+      <class name="Tests.PasswordTests"/>
+    </classes>
+  </test>
+  <test name="Public website (logged out)">
+    <classes>
+      <class name="Tests.RegistrationTests"/>
+    </classes>
+  </test>
+  <test name="Employee side (Odoo backend)">
+    <classes>
+      <class name="Tests.KitchenDisplayTests"/>
+      <class name="Tests.AccountingDashboardTests"/>
+      <class name="Tests.DocumentsTests"/>
+      <class name="Tests.ProjectsTests"/>
+      <class name="Tests.TimesheetsPlanningTests"/>
+    </classes>
+  </test>
+</suite>

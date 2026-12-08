@@ -1,0 +1,54 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Odoo Tests">
+  <test name="Original Odoo tests">
+    <classes>
+      <class name="Tests.Appointments" />
+      <class name="Tests.Apps_Tests" />
+      <class name="Tests.BarcodeScanTests" />
+      <class name="Tests.Calendar" />
+      <class name="Tests.CompanyTest" />
+      <class name="Tests.Contact_Us_Test" />
+      <class name="Tests.Contacts" />
+      <class name="Tests.CrmTest" />
+      <class name="Tests.DashboardsTest" />
+      <class name="Tests.Discuss" />
+      <class name="Tests.Expenses_Test" />
+      <class name="Tests.InventoryCountTests" />
+      <class name="Tests.Knowledge" />
+      <class name="Tests.LogoutTest" />
+      <class name="Tests.OdooTest" />
+      <class name="Tests.PosTest" />
+      <class name="Tests.RecruitmentTest" />
+      <class name="Tests.RentalTest" />
+      <class name="Tests.SalesTest" />
+      <class name="Tests.SubscriptionsTest" />
+      <class name="Tests.ToDo" />
+      <class name="Tests.TopBarMenuTest" />
+      <class name="Tests.UserStatusTest" />
+    </classes>
+  </test>
+  <test name="Customer portal (My Account)">
+    <classes>
+      <class name="Tests.MyAccountPortalTests" />
+      <class name="Tests.AccountNavigationTests" />
+      <class name="Tests.InvoiceDetailsTests" />
+      <class name="Tests.OrderTests" />
+      <class name="Tests.AddressAndNewsletterTests" />
+      <class name="Tests.PasswordTests" />
+    </classes>
+  </test>
+  <test name="Public website (logged out)">
+    <classes>
+      <class name="Tests.RegistrationTests" />
+    </classes>
+  </test>
+  <test name="Employee side (Odoo backend)">
+    <classes>
+      <class name="Tests.KitchenDisplayTests" />
+      <class name="Tests.AccountingDashboardTests" />
+      <class name="Tests.DocumentsTests" />
+      <class name="Tests.ProjectsTests" />
+      <class name="Tests.TimesheetsPlanningTests" />
+    </classes>
+  </test>
+</suite>
