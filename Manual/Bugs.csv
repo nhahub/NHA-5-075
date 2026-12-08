@@ -1,0 +1,2065 @@
+Summary,Issue key,Issue id,Issue Type,Status,Project key,Project name,Project type,Project lead,Project lead id,Project description,Priority,Resolution,Assignee,Assignee Id,Reporter,Reporter Id,Creator,Creator Id,Created,Updated,Last Viewed,Resolved,Due date,Votes,Labels,Labels,Labels,Labels,Description,Environment,Watchers,Watchers Id,Original estimate,Remaining Estimate,Time Spent,Work Ratio,Σ Original Estimate,Σ Remaining Estimate,Σ Time Spent,Security Level,Inward issue link (Blocks),Inward issue link (Blocks),Inward issue link (Blocks),Inward issue link (Blocks),Outward issue link (Blocks),Inward issue link (Relates),Inward issue link (Relates),Outward issue link (Relates),Attachment,Attachment,Attachment,Custom field (Development),Custom field (Issue color),Custom field (Rank),Sprint,Custom field (Start date),Custom field (Story point estimate),Custom field (Team),Custom field (Vulnerability),Custom field (Vulnerability),Comment,Parent,Parent key,Parent summary,Status category,Status category changed
+Error while inviting new person,TFP-2825,12890,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,30/Nov/26 9:47 PM,02/Dec/26 3:26 PM,,30/Nov/26 9:49 PM,,0,,,,,"*Precondition:* User is logged in to the Odoo demo database.
+
+*Steps to reproduce:*
+
+# Open [https://master.odoo.com/saas_master/demo/|https://master.odoo.com/saas_master/demo/] in the browser.
+# Click the Settings app.
+# Type an email.
+# Click New.
+
+*Test data:* [test.user@example.com|mailto:test.user@example.com]
+
+*Expected result:* The invitation is sent and shown in the pending list. Run only if you accept a test invitation.
+
+*Postcondition:* The invitation is sent and the address shows as a pending invitation. Cancel the invitation afterwards if it is not wanted.
+
+*Actual result:* Error message” Could not contact the mail server, please check your outgoing email server configuration ”",,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,,,,,,,,,,,,,,,,,,,{},,0|i004xq:,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,30/Nov/26 9:49 PM
+Potential Configuration menu navigation failure,TFP-2824,12889,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,30/Nov/26 8:27 PM,04/Dec/26 8:45 PM,,30/Nov/26 8:45 PM,,0,needs-verification,potential-bug,qa,sprint-3,"Potential defect — NOT CONFIRMED.
+Module: Configuration
+Severity: Minor | Priority: Medium
+Steps:
+
+# Open Configuration.
+# Select Activity Plans.
+# Observe the destination page.
+Expected: Activity Plans page loads correctly without errors.
+Actual: Not yet verified; execute to confirm.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,,,,,{},,0|i0001j:00dr,,,,,,,,10179,TFP-148,Employee-side,Done,30/Nov/26 8:45 PM
+Potential duplicate schedule notifications,TFP-2823,12888,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,30/Nov/26 8:27 PM,04/Dec/26 8:45 PM,,30/Nov/26 8:45 PM,,0,needs-verification,potential-bug,qa,sprint-3,"Potential defect — NOT CONFIRMED.
+Module: Schedule
+Severity: Major | Priority: Medium
+Steps:
+
+# Publish a schedule.
+# Repeat publishing for the same period and employees.
+Expected: Duplicate notifications are prevented or clearly handled.
+Actual: Not yet verified; execute to confirm.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,,,,,{},,0|i0001j:00d9,,,,,,,,10179,TFP-148,Employee-side,Done,30/Nov/26 8:45 PM
+ Potential invalid schedule period accepted,TFP-2822,12887,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,30/Nov/26 8:27 PM,04/Dec/26 8:45 PM,,30/Nov/26 8:49 PM,,0,needs-verification,potential-bug,qa,sprint-3,"Potential defect — NOT CONFIRMED.
+Module: Publish & Send
+Severity: Major | Priority: High
+Steps:
+
+# Open Publish & Send.
+# Set start date to December 5 and end date to November 29.
+# Click Publish & Send.
+Expected: Publishing is blocked and validation is displayed.
+Actual: Not yet verified; execute to confirm.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,,,,,{},,0|i0001j:00di,,,,,,,,10179,TFP-148,Employee-side,Done,30/Nov/26 8:49 PM
+Potential invalid shift time range accepted,TFP-2821,12886,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,30/Nov/26 8:27 PM,04/Dec/26 8:45 PM,,30/Nov/26 8:49 PM,,0,needs-verification,potential-bug,qa,sprint-3,"Potential defect — NOT CONFIRMED.
+Module: Add Shift
+Severity: Major | Priority: High
+Steps:
+
+# Open Add Shift.
+# Set start to 5:00 PM and end to 9:00 AM on the same date.
+# Click Save.
+Expected: Invalid range is rejected, or overnight shifts are explicitly supported.
+Actual: Not yet verified; execute to confirm.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,,,,,{},,0|i0001j:00e,,,,,,,,10179,TFP-148,Employee-side,Done,30/Nov/26 8:49 PM
+Potential missing validation for required shift fields,TFP-2820,12885,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,30/Nov/26 8:27 PM,04/Dec/26 8:45 PM,,30/Nov/26 8:49 PM,,0,needs-verification,potential-bug,qa,sprint-3,"Potential defect — NOT CONFIRMED.
+Module: Add Shift
+Severity: Major | Priority: High
+Description: Verify whether the form allows publishing when Project, Task, and Customer are empty. Their required status may depend on configuration.
+Steps:
+
+# Open Add Shift.
+# Leave Project, Task, and Customer empty.
+# Click Publish.
+Expected: Mandatory fields are validated according to configuration.
+Actual: Not yet verified; execute to confirm.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,,,,,{},,0|i0001j:00d4,,,,,,,,10179,TFP-148,Employee-side,Done,30/Nov/26 8:49 PM
+Task deadline or priority changes are not saved,TFP-2771,12836,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,30/Nov/26 7:55 PM,02/Dec/26 6:01 PM,,30/Nov/26 9:40 PM,,0,,,,,"*Environment:*
+
+* Application: Odoo
+* Browser: Google Chrome
+* OS: Windows 10
+
+*Description:* Potential/unverified bug: Changes to task deadline or priority may not persist.
+
+*Steps to Reproduce:*
+
+# Open a test task.
+# Change its deadline or priority.
+# Save and refresh.
+# Reopen the task.
+
+*Expected Result:* Saved deadline and priority remain correctly displayed.
+
+*Actual Result:* To be verified after reproduction.
+
+*Attachments / Evidence:* Attach screenshot or recording if reproduced.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-272,,,,{},,0|i000nh:zzzzv,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,30/Nov/26 9:40 PM
+ search displays unrelated records,TFP-2770,12835,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,30/Nov/26 7:55 PM,02/Dec/26 6:01 PM,,30/Nov/26 9:40 PM,,0,,,,,"*Environment:*
+
+* Application: Odoo
+* Browser: Google Chrome
+* OS: Windows 10
+
+*Description:* Potential/unverified bug: Search results may include unrelated project or task records.
+
+*Steps to Reproduce:*
+
+# Open the project or task listing.
+# Search for a specific unique name.
+# Review the results.
+
+*Expected Result:* Results match the search term and do not contain unrelated records.
+
+*Actual Result:* To be verified after reproduction.
+
+*Attachments / Evidence:* Attach screenshot or recording if reproduced.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-272,,,,{},,0|i000nh:zzzzr,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,30/Nov/26 9:40 PM
+ Task stage change does not persist,TFP-2769,12834,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,30/Nov/26 7:55 PM,02/Dec/26 6:01 PM,,30/Nov/26 9:40 PM,,0,,,,,"*Environment:*
+
+* Application: Odoo
+* Browser: Google Chrome
+* OS: Windows 10
+
+*Description:* Potential/unverified bug: A stage change may not be saved.
+
+*Steps to Reproduce:*
+
+# Open a task.
+# Change its stage.
+# Refresh the project view.
+# Verify the stage.
+
+*Expected Result:* The task remains in the selected stage.
+
+*Actual Result:* To be verified after reproduction.
+
+*Attachments / Evidence:* Attach screenshot or recording if reproduced.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-272,,,,{},,0|i000nh:zzzzi,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,30/Nov/26 9:40 PM
+Task assignment does not persist,TFP-2768,12833,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,30/Nov/26 7:55 PM,02/Dec/26 6:01 PM,,30/Nov/26 9:40 PM,,0,,,,,"*Environment:*
+
+* Application: Odoo
+* Browser: Google Chrome
+* OS: Windows 10
+
+*Description:* Potential/unverified bug: A task assignee may not remain saved.
+
+*Steps to Reproduce:*
+
+# Open a test task.
+# Assign an available user.
+# Save.
+# Refresh and reopen the task.
+
+*Expected Result:* The selected assignee persists.
+
+*Actual Result:* To be verified after reproduction.
+
+*Attachments / Evidence:* Attach screenshot or recording if reproduced.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-272,,,,{},,0|i000nh:zzzz,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,30/Nov/26 9:40 PM
+creation fails to save required project data,TFP-2767,12832,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,30/Nov/26 7:55 PM,02/Dec/26 6:01 PM,,30/Nov/26 9:40 PM,,0,,,,,"*Environment:*
+
+* Application: Odoo
+* Browser: Google Chrome
+* OS: Windows 10
+
+*Description:* Potential/unverified bug: Project creation may fail or omit submitted values.
+
+*Steps to Reproduce:*
+
+# Open Projects.
+# Create a test project and enter required information.
+# Save.
+# Reopen the project.
+
+*Expected Result:* The project is created and required values are saved.
+
+*Actual Result:* To be verified after reproduction.
+
+*Attachments / Evidence:* Attach screenshot or recording if reproduced.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-272,,,,{},,0|i000nh:zzzy,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,30/Nov/26 9:40 PM
+ Delete action leaves document visible after refresh,TFP-2766,12831,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,30/Nov/26 7:55 PM,01/Dec/26 10:58 PM,,30/Nov/26 8:39 PM,,0,,,,,"*Environment:*
+
+* Application: Odoo
+* Browser: Google Chrome
+* OS: Windows 10
+
+*Description:* Potential/unverified bug: A deleted test document may remain in the listing after refresh.
+
+*Steps to Reproduce:*
+
+# Delete a disposable test document.
+# Refresh Documents.
+# Search for the deleted document.
+
+*Expected Result:* The deleted document no longer appears in the listing.
+
+*Actual Result:* To be verified after reproduction.
+
+*Attachments / Evidence:* Attach screenshot or recording if reproduced.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-271,,,,{},,0|i000na:zzzzz,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,30/Nov/26 8:39 PM
+Search or filter returns unrelated documents,TFP-2765,12830,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,30/Nov/26 7:55 PM,01/Dec/26 10:58 PM,,30/Nov/26 8:39 PM,,0,,,,,"*Environment:*
+
+* Application: Odoo
+* Browser: Google Chrome
+* OS: Windows 10
+
+*Description:* Potential/unverified bug: Search or filtering may show items that do not match the selected criteria.
+
+*Steps to Reproduce:*
+
+# Open Documents.
+# Apply a search term or filter.
+# Review the results.
+
+*Expected Result:* Results match the search or selected filter.
+
+*Actual Result:* To be verified after reproduction.
+
+*Attachments / Evidence:* Attach screenshot or recording if reproduced.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-271,,,,{},,0|i000na:zzzzy,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,30/Nov/26 8:39 PM
+Document move action places file in incorrect folder,TFP-2764,12829,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,30/Nov/26 7:55 PM,01/Dec/26 10:58 PM,,30/Nov/26 8:39 PM,,0,,,,,"*Environment:*
+
+* Application: Odoo
+* Browser: Google Chrome
+* OS: Windows 10
+
+*Description:* Potential/unverified bug: A document may be moved to a folder other than the selected destination.
+
+*Steps to Reproduce:*
+
+# Select a test document.
+# Choose Move.
+# Select the intended destination.
+# Confirm and inspect the destination.
+
+*Expected Result:* The document appears in the selected destination folder.
+
+*Actual Result:* To be verified after reproduction.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-271,,,,{},,0|i000na:zzzzx,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,30/Nov/26 8:39 PM
+Folder rename is not persisted,TFP-2763,12828,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,30/Nov/26 7:55 PM,01/Dec/26 10:58 PM,,30/Nov/26 8:39 PM,,0,,,,,"*Environment:*
+
+* Application: Odoo
+* Browser: Google Chrome
+* OS: Windows 10
+
+*Description:* Potential/unverified bug: A folder's new name may not persist after saving or refreshing.
+
+*Steps to Reproduce:*
+
+# Open Documents.
+# Rename a disposable test folder.
+# Refresh the page.
+# Check the folder name.
+
+*Expected Result:* The new folder name persists after refresh.
+
+*Actual Result:* To be verified after reproduction.
+
+*Attachments / Evidence:* Attach screenshot or recording if reproduced.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-271,,,,{},,0|i000na:zzzzv,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,30/Nov/26 8:39 PM
+Upload action fails to display uploaded file,TFP-2762,12827,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,30/Nov/26 7:55 PM,01/Dec/26 10:58 PM,,30/Nov/26 8:39 PM,,0,,,,,"*Environment:*
+
+* Application: Odoo
+* Browser: Google Chrome
+* OS: Windows 10
+
+*Description:* Potential/unverified bug: A successful upload may not appear in the selected workspace.
+
+*Steps to Reproduce:*
+
+# Open Documents.
+# Upload a supported test file.
+# Wait for upload completion.
+# Observe the workspace.
+
+*Expected Result:* The uploaded file appears in the selected workspace.
+
+*Actual Result:* To be verified after reproduction.
+
+*Attachments / Evidence:* Attach screenshot or recording if reproduced.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-271,,,,{},,0|i000na:zzzzr,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,30/Nov/26 8:39 PM
+Weekly schedule displays incorrect shift duration,TFP-2721,12786,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,30/Nov/26 7:43 PM,02/Dec/26 6:02 PM,30/Nov/26 9:47 PM,30/Nov/26 9:48 PM,,0,,,,,"*Environment:*
+
+* Application: Odoo
+* Browser: Google Chrome
+* OS: Windows 10
+
+*Description:* Potential/unverified bug: A shift duration or weekly total may be calculated incorrectly.
+
+*Steps to Reproduce:*
+
+# Open Planning for a week containing scheduled shifts.
+# Review shift durations and weekly totals.
+# Compare displayed totals with the shift time ranges.
+
+*Expected Result:* Shift durations and weekly totals are accurate.
+
+*Actual Result:* To be verified after reproduction.
+
+*Attachments / Evidence:* To be attached if reproduced.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-274,,,,{},,0|i000nz:zzzzy,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,30/Nov/26 9:48 PM
+Schedule does not refresh after a shift is assigned,TFP-2720,12785,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,30/Nov/26 7:43 PM,02/Dec/26 6:02 PM,30/Nov/26 9:51 PM,30/Nov/26 9:51 PM,,0,,,,,"*Environment:*
+
+* Application: Odoo
+* Browser: Google Chrome
+* OS: Windows 10
+
+*Description:* Potential/unverified bug: The schedule may not reflect an assignment after the action completes.
+
+*Steps to Reproduce:*
+
+# Open Planning.
+# Assign a shift from the To Schedule panel if permitted.
+# Observe the employee schedule and panel.
+
+*Expected Result:* The assigned shift appears in the schedule and is removed from the unscheduled panel as applicable.
+
+*Actual Result:* To be verified after reproduction.
+
+*Attachments / Evidence:* To be attached if reproduced.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-274,,,,{},,0|i000nz:zzzzv,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,30/Nov/26 9:51 PM
+Shift details are inconsistent between schedule and shift popup,TFP-2719,12784,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,30/Nov/26 7:43 PM,02/Dec/26 6:02 PM,30/Nov/26 9:52 PM,30/Nov/26 9:48 PM,,0,,,,,"*Environment:*
+
+* Application: Odoo
+* Browser: Google Chrome
+* OS: Windows 10
+
+*Description:* Potential/unverified bug: Shift information shown in the schedule may differ from the details popup.
+
+*Steps to Reproduce:*
+
+# Open Planning.
+# Select an existing shift.
+# Compare the details popup with the schedule card.
+
+*Expected Result:* Shift information matches between the card and details.
+
+*Actual Result:* To be verified after reproduction.
+
+*Attachments / Evidence:* To be attached if reproduced.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-274,,,,{},,0|i000nz:zzzzx,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,30/Nov/26 9:48 PM
+Timesheet entry is duplicated after saving,TFP-2718,12783,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,30/Nov/26 7:42 PM,02/Dec/26 6:02 PM,30/Nov/26 9:47 PM,30/Nov/26 9:47 PM,,0,,,,,"*Environment:*
+
+* Application: Odoo
+* Browser: Google Chrome
+* OS: Windows 10
+
+*Description:* Potential/unverified bug: An entry may appear more than once after a save action.
+
+*Steps to Reproduce:*
+
+# Open My Timesheets.
+# Create a new entry and save it.
+# Observe the grid for duplicate entries.
+
+*Expected Result:* Only one saved entry appears for the submitted data.
+
+*Actual Result:* To be verified after reproduction.
+
+*Attachments / Evidence:* To be attached if reproduced.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-273,,,,{},,0|i000nv:zzzzzzi,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,30/Nov/26 9:47 PM
+Validation message is missing for an invalid duration,TFP-2717,12782,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,30/Nov/26 7:42 PM,02/Dec/26 6:02 PM,30/Nov/26 9:47 PM,30/Nov/26 9:46 PM,,0,,,,,"*Environment:*
+
+* Application: Odoo
+* Browser: Google Chrome
+* OS: Windows 10
+
+*Description:* Potential/unverified bug: Invalid duration input may be accepted or may not display validation feedback.
+
+*Steps to Reproduce:*
+
+# Open My Timesheets.
+# Enter an invalid duration value.
+# Attempt to save.
+# Observe validation behavior.
+
+*Expected Result:* Invalid input is rejected with clear validation feedback.
+
+*Actual Result:* To be verified after reproduction.
+
+*Attachments / Evidence:* To be attached if reproduced.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-273,,,,{},,0|i000nv:zzzzzz,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,30/Nov/26 9:46 PM
+Daily total does not update after entering hours,TFP-2716,12781,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,30/Nov/26 7:42 PM,02/Dec/26 6:02 PM,30/Nov/26 9:46 PM,30/Nov/26 9:46 PM,,0,,,,,"*Environment:*
+
+* Application: Odoo
+* Browser: Google Chrome
+* OS: Windows 10
+
+*Description:* Potential/unverified bug: Daily totals may fail to recalculate after a timesheet line is added or edited.
+
+*Steps to Reproduce:*
+
+# Open My Timesheets.
+# Add or edit an entry for a day.
+# Save the entry.
+# Observe the daily total.
+
+*Expected Result:* The daily total reflects the saved hours.
+
+*Actual Result:* To be verified after reproduction.
+
+*Attachments / Evidence:* To be attached if reproduced.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-273,,,,{},,0|i000nv:zzzzzy,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,30/Nov/26 9:46 PM
+ Deleted entry remains displayed in the timesheet grid,TFP-2704,12769,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,30/Nov/26 7:25 PM,02/Dec/26 6:02 PM,30/Nov/26 9:44 PM,30/Nov/26 9:44 PM,,0,,,,,"*Environment:*
+
+* Application: Odoo
+* Browser: Google Chrome
+* OS: Windows 10
+
+*Description:* A deleted timesheet entry may remain displayed in the timesheet grid after deletion.
+
+*Steps to Reproduce:*
+
+# Log in to Odoo.
+# Open the Timesheets module.
+# Locate an existing timesheet entry.
+# Delete the entry.
+# Refresh the page.
+# Verify whether the deleted entry remains displayed.
+
+*Expected Result:* The deleted entry is removed from the grid and no longer contributes to daily or weekly totals.
+
+*Actual Result:* To be verified.
+
+*Attachments / Evidence:* Screenshot or recording, if reproduced.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-273,,,,{},,0|i000nv:zzzzx,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,30/Nov/26 9:44 PM
+Saved entry disappears after refreshing the page,TFP-2703,12768,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,30/Nov/26 7:24 PM,02/Dec/26 6:02 PM,30/Nov/26 9:43 PM,30/Nov/26 9:44 PM,,0,,,,,"*Environment:*
+
+* Application: Odoo
+* Browser: Google Chrome
+* OS: Windows 10
+
+*Description:* A saved timesheet entry may no longer appear in the grid after refreshing the page.
+
+*Steps to Reproduce:*
+
+# Log in to Odoo.
+# Open the Timesheets module.
+# Create a timesheet entry.
+# Save the entry.
+# Refresh the browser page.
+# Navigate to the same week.
+# Verify whether the entry remains displayed.
+
+*Expected Result:* The saved timesheet entry remains displayed after refreshing the page.
+
+*Actual Result:* To be verified.
+
+*Attachments / Evidence:* Screenshot or recording, if reproduced.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-273,,,,{},,0|i000nv:zzzzv,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,30/Nov/26 9:44 PM
+ Weekly total is incorrectly calculated after adding an entry,TFP-2702,12767,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,30/Nov/26 7:24 PM,02/Dec/26 6:02 PM,30/Nov/26 9:43 PM,30/Nov/26 9:43 PM,,0,,,,,"*Environment:*
+
+* Application: Odoo
+* Browser: Google Chrome
+* OS: Windows 10
+
+*Description:* The weekly total may not be recalculated correctly after adding a new timesheet entry.
+
+*Steps to Reproduce:*
+
+# Log in to Odoo.
+# Open the Timesheets module.
+# Navigate to the selected week.
+# Click Add a Line.
+# Select a project and task.
+# Enter hours for a selected day.
+# Save the entry.
+# Compare recorded hours with the displayed weekly total.
+
+*Expected Result:* The weekly total is updated correctly based on the newly recorded hours.
+
+*Actual Result:* To be verified.
+
+*Attachments / Evidence:* Screenshot showing the recorded hours and weekly total, if reproduced.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-273,,,,{},,0|i000nv:zzzzr,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,30/Nov/26 9:43 PM
+Verify that employee shows 0h for the week in Schedule by Resource,TFP-2685,12750,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Low,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,30/Nov/26 7:09 PM,07/Dec/26 12:07 AM,,30/Nov/26 7:33 PM,,0,,,,,"*Environment:*
+
+* Browser: Google Chrome
+* OS: Windows 10 Pro
+* 
+
+*Description:* In Planning > Schedule by Resource, Anita Oliver reportedly shows 0h for Week 49 while most other employees show 40h. Verify the employee's work schedule and time off to determine whether the value is expected.
+
+*Steps to Reproduce:*
+
+# Log in to Odoo with access to Planning.
+# Open Planning > Schedule by Resource for Week 49 (November 29–December 5).
+# Locate Anita Oliver and compare with another employee such as Beth Evans.
+# Check Anita Oliver's working schedule and time off for that week.
+# Verify whether the displayed hours are correct.
+
+*Expected Result:* Weekly hours reflect the employee's schedule and approved time off, and the displayed information is consistent.
+
+*Actual Result:* Anita Oliver reportedly displays 0h for Week 49. Verify the schedule and time-off records before treating this as a defect.
+
+*Attachments / Evidence:* Screenshot if reproduced.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-274,,,,{},,0|i000nz:r,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,30/Nov/26 7:33 PM
+Verify that Negative remaining hours shown on project cards,TFP-2684,12749,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,30/Nov/26 7:09 PM,02/Dec/26 6:01 PM,,30/Nov/26 7:39 PM,,0,,,,,"*Environment:*
+
+* Application: Odoo
+* Browser: Google Chrome
+* OS: Windows 10 Pro
+* Database: Odoo demo
+
+*Description:* Project cards reportedly show negative remaining hours for AGR - S00070 (-184h 30m) and DPC - S00071 (-4h). Verify the allocated and logged hours to confirm whether the calculation is incorrect.
+
+*Steps to Reproduce:*
+
+# Log in to Odoo with an account that can access Projects.
+# Open Project > Projects in Kanban view.
+# Locate AGR - S00070 and DPC - S00071.
+# Open each project and compare allocated hours with logged timesheets.
+# Verify the remaining-hours calculation.
+
+*Expected Result:* Remaining hours accurately reflect the difference between allocated and logged hours, and any overrun is clearly indicated.
+
+*Actual Result:* The cards reportedly display -184h 30m and -4h respectively. Verify calculations and display during reproduction before treating this as a defect.
+
+*Attachments / Evidence:* Screenshot if reproduced.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-272,,,,{},,0|i000nh:i,TFP Sprint 2,,,,,,,,,,Done,30/Nov/26 7:39 PM
+Verify that Grid/List view switching does not work,TFP-2683,12748,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,30/Nov/26 7:09 PM,02/Dec/26 6:01 PM,,30/Nov/26 7:39 PM,,0,,,,,"*Environment:*
+
+* Application: Odoo
+* Browser: Google Chrome
+* OS: Windows 10
+* Database: Odoo demo
+
+*Description:*
+Switching between Grid and List views in Timesheets may not display the selected view correctly. The behavior requires reproduction and confirmation.
+
+*Steps to Reproduce:*
+
+# Log in to Odoo with an account that can access Timesheets.
+# Open Timesheets > My Timesheets.
+# Locate the view switcher.
+# Click List view.
+# Verify the displayed view.
+# Switch back to Grid view.
+# Verify the displayed view.
+
+*Expected Result:*
+Each view opens and displays the timesheet data in its layout without error.
+
+*Actual Result:*
+To be verified during reproduction. Record the actual behavior observed.
+
+*Attachments / Evidence:*
+Attach a screenshot or recording if reproduced.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-272,,,,{},,0|i000nv:r,TFP Sprint 2,,,,,,,,,,Done,30/Nov/26 7:39 PM
+Verify that Header hours do not match empty week grid,TFP-2682,12747,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,30/Nov/26 7:09 PM,02/Dec/26 6:02 PM,,30/Nov/26 7:39 PM,,0,,,,,"*Environment:*
+
+* Application: Odoo
+* Browser: Google Chrome
+* OS: Windows 10
+* Database: Odoo demo
+
+*Description:*
+The Timesheets header reportedly shows summary hours while the selected week grid displays no entries. The scope of the summary counters must be verified during reproduction.
+
+*Steps to Reproduce:*
+
+# Log in to Odoo with an account that can access Timesheets.
+# Open Timesheets > My Timesheets in Grid view.
+# Select a week with no timesheet entries.
+# Compare the header counters with the selected-week grid.
+# Check the List view for the same period.
+
+*Expected Result:*
+The totals are clearly scoped to the displayed date range, or the scope of the summary totals is clearly indicated.
+
+*Actual Result:*
+To be verified during reproduction. Record the observed values and date ranges.
+
+*Attachments / Evidence:*
+Attach a screenshot if reproduced.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-273,,,,{},,0|i000nv:i,TFP Sprint 2,,,,,,,,,,Done,30/Nov/26 7:39 PM
+the Upload feature is not working,TFP-2189,12254,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,30/Nov/26 3:05 PM,05/Dec/26 9:40 PM,,30/Nov/26 3:06 PM,,0,,,,,"*Precondition:* User is logged in to the Odoo demo database.
+
+*Steps Reproduce:*
+
+# Open [https://master.odoo.com/saas_master/demo/|https://master.odoo.com/saas_master/demo/] in the browser.
+# Click the Expenses app.
+# Click My Expenses from the navbar.
+# Click My Expenses from the dropdown menue
+# Click Upload.
+# select your file
+
+*Test data:* N/A
+
+*Expected result:* A file is uploaded
+
+*Postcondition:* The screen stays as shown in Expected Result. No data is created, changed or deleted.
+
+*Actual result:*  The file is not uploaded with message”Not enough credits for data extractionNot enough credits for data extraction “",,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,,,,,,,,,,,,,,,,,,,{},,0|i004nh:,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,30/Nov/26 3:06 PM
+The print button is not working,TFP-2077,12142,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,30/Nov/26 2:23 AM,07/Dec/26 12:12 AM,,30/Nov/26 2:23 AM,,0,,,,,"*Precondition:* User is logged in to the Odoo demo database.
+
+*Steps to reproduce:*
+
+# Open [+https://master.odoo.com/saas_master/demo/+|https://master.odoo.com/saas_master/demo/]
+# Click on payroll.
+# Click Payslips, then Payslips.
+# Open a Draft payslip.
+# Click Print.
+
+*Test data:* N/A
+
+*Expected result:* the print menu opens.
+
+*Postcondition:* The screen or dialog opened by this click stays open for review. Nothing is saved, bought or changed in the database unless a Save or confirm button is clicked.
+
+*Actual result:  a pdf is  for permision to be downloaded on your device*",,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,,,,,,,,,,,,TFP-1998,,,,,,,{},,0|i003uo:,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,30/Nov/26 2:23 AM
+Cancel button inside the new cycle off is not working,TFP-2075,12140,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,30/Nov/26 1:55 AM,05/Dec/26 9:40 PM,,30/Nov/26 1:57 AM,,0,,,,,"*Precondition:* User is logged in to the Odoo demo database.
+
+*Steps:*
+
+# Open [+https://master.odoo.com/saas_master/demo/+|https://master.odoo.com/saas_master/demo/]
+# Click on payroll.
+# Click Payslips, then Payslips.
+# Click New Off-Cycle.
+# Click Cancel button
+
+*Test data:* N/A
+
+*Expected result:* Creation of new off cycle is canceled .
+
+*Postcondition:* A new empty form is open. No record is created until Save is clicked, and leaving the form without saving creates nothing.
+
+*Actual result:* Creation of new off cycle is canceled not canceled and error message is displayed “Missing required fields”.",,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,,,,,,,,,,,,,,,,,,,{},,0|i003sj:i,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,30/Nov/26 1:57 AM
+The Employee field is highlighted as optional Although it is optional field,TFP-2071,12136,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,30/Nov/26 1:11 AM,05/Dec/26 9:40 PM,,30/Nov/26 1:16 AM,,0,,,,,"*Description:* Verify Configure benefit will work without entering Employee field.
+
+*Precondition:* User is logged in to the Odoo demo database.
+
+*Steps:*
+
+# Open [+https://master.odoo.com/saas_master/demo/+|https://master.odoo.com/saas_master/demo/]
+# Click on payroll.
+# Click on Employees on Navbar
+# .Click on Employees from the drop down menue
+# Open Employees.
+# Click Employees
+# Click Salary Calculator.
+# Click Configure Benefits
+
+*Test data:* N/A
+
+*Expected result:* A salary calculator window opens
+
+*Postcondition:* Benefit is configured.
+
+*Actual result:*
+
+Error displayed ”Missing required fields: Salary, Employee”.",,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,,,,,,,,,,,,,,,,,,,{},,0|i003px:i,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,30/Nov/26 1:16 AM
+The new customer is not added after entering valid data,TFP-2069,12134,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,30/Nov/26 1:00 AM,05/Dec/26 9:40 PM,,30/Nov/26 1:03 AM,,0,,,,,"Description : The new customer is not added after entering valid data
+
+Steps to Reproduce : 
+
+1-Open [https://master.odoo.com/saas_master/demo/|https://master.odoo.com/saas_master/demo/]
+
+# Click on payroll.
+# Click on Employees on Navbar
+# .Click on Employees from the drop down menue
+# Open Employees.
+# Click New on the top left of the page.
+# Enter  Data.
+# Save.
+
+*Test data:* Name: “TestName”
+
+ Email: ”test@gmail.com”
+
+Account number:”12345678910”
+
+*Expected result:* The employee is not saved .
+
+*Postcondition:* The new record is saved with the test data from this case and appears in its list. No existing record is changed.
+
+*Actual result: :* {color:#ffffff}Validation Error{color}
+
+Cannot create light user for an employee without login (email address or related contact).",,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,,,,,,,,,,,,,,,,,,,{},,0|i003pl:,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,30/Nov/26 1:03 AM
+The hierarchy view doesn't show data correctly,TFP-2067,12132,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,30/Nov/26 12:31 AM,05/Dec/26 9:40 PM,,30/Nov/26 12:34 AM,,0,,,,,"Description : the Hierarchy doesn’t show the same data in the other views
+
+Steps to Reproduce : 
+
+1- Open [+https://master.odoo.com/saas_master/demo/+|https://master.odoo.com/saas_master/demo/]
+
+# Click on payroll.
+# Click on Employees on Navbar
+# .Click on Employees from the drop down menue
+# Open Employees.
+# Click the Hierarchy View button in the view switcher.
+
+*Test data:* N/A
+
+*Expected result:* Hierarchy View renders without errors and the active view button is highlighted.
+
+*Postcondition:* The List view is displayed No data is created, changed or deleted.
+
+*Actual result:*
+
+the hierarchy is not displaying the same data in otheer views as it doesn’t show data of specific employee.",,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,,,,,,,,,,,,,,,,,,,{},,0|i003p1:i,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,30/Nov/26 12:34 AM
+Restoring a refused application returns it to the first stage (New) instead of the stage it was in before refusal,TFP-1805,11870,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,29/Nov/26 5:22 PM,29/Nov/26 7:07 PM,,29/Nov/26 5:25 PM,,0,,,,,"*Linked test case:* Verify restoring a refused application (second stage)
+
+*Environment*
+
+* URL: demo1.odoo.com
+* App: Recruitment, Applications pipeline (Kanban)
+* Browser: Chrome (dark mode)
+
+*Steps to Reproduce*
+
+# Open the Applications pipeline and open a test application in the *New* stage.
+# Move it to the second stage (*Qualification*) from the status bar.
+# Click *Refuse*, select a refusal reason, and confirm.
+# Remove the *Applicants* filter and enable the *Refused* filter.
+# Open the refused application and click *Restore*.
+# Go back to the pipeline.
+
+*Actual Result*
+The restored application is displayed in the *New* stage (the first stage).
+
+*Expected Result*
+The restored application is displayed again in the second stage (*Qualification*).
+
+*Additional notes*
+
+* The stage the application was in before refusal is not kept after restore.",,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,,,,,,,,,,,,,,,,,,,,{},,0|i000o3:fzt,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,29/Nov/26 5:25 PM
+Expected Salary field accepts a negative value (-5000) without any validation message,TFP-1804,11869,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,29/Nov/26 4:57 PM,29/Nov/26 7:07 PM,,29/Nov/26 4:59 PM,,0,,,,,"*Linked test case:* TFP-913
+
+*Environment*
+
+* URL: demo1.odoo.com
+* App: Recruitment, Applications
+* Browser: Chrome (dark mode)
+* Record tested: application 44 ({{/odoo/recruitment-applications/44}})
+
+*Steps to Reproduce*
+
+# Open Recruitment, then Applications, and open any application.
+# Go to the *Details* tab.
+# In the Salary Package section, enter {{-5000}} in the *Expected* field.
+# Click Save.
+
+*Actual Result*
+The value {{$ -5,000.00}} is accepted and displayed in the Expected field. No error message and no red highlight on the field.
+
+*Expected Result*
+The negative value is not accepted and a clear message is displayed.
+
+*Additional notes*
+
+* The *Proposed* salary field is next to it and may have the same issue; it was not tested.
+* Same pattern as TFP-1803: the application form does not validate some input values.
+!image-20261129-145930.png|width=254,alt=""image-20261129-145930.png""!",,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,,,,,,,,,,,,,,,,,29/Nov/26 4:59 PM;ug:415e5a5e-c322-40f6-a9f8-5a25e3763bb9;image-20261129-145930.png;https://aya5445010.atlassian.net/rest/api/3/attachment/content/10083,,,{},,0|i000o3:ezzxi,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,29/Nov/26 4:59 PM
+"Full application form saves an invalid email (""abc.com"") without any validation message",TFP-1803,11868,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,29/Nov/26 4:44 PM,29/Nov/26 7:07 PM,,29/Nov/26 4:47 PM,,0,,,,,"*Linked test case:* TFP-826
+
+*Environment*
+
+* URL: demo1.odoo.com
+* App: Recruitment, Applications pipeline
+* Browser: Chrome (dark mode)
+* Job position: Experienced Developer
+
+*Steps to Reproduce*
+
+# Open Recruitment, then the Applications pipeline of the job position ""Experienced Developer"".
+# Click *New* to open the full form.
+# Enter an applicant name and select the job position.
+# Enter {{abc.com}} in the Email field.
+# Click Save.
+
+*Actual Result*
+The application is saved (it appears as 10 / 10 in the pager) with the invalid email {{abc.com}}. No error message and no red highlight on the Email field.
+
+*Expected Result*
+The application is not saved and a clear message states that the email is not valid.
+
+*Additional notes*
+
+* The same behavior was seen earlier with the email {{omarmmb123}} (record 43), so it is reproducible with two different invalid values.
+* This is a separate issue from TFP-1802 (Email field missing from the Quick Create card).",,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,,,,,,,,,,,,,,,,,,,,{},,0|i000o3:ezt,TFP Sprint 2,,,,,,"29/Nov/26 4:45 PM;712020:464ff431-f744-40b9-95f2-21646060feac;*Linked test case:* TFP-826
+*Priority suggestion:* Medium
+
+*Environment*
+
+* URL: demo1.odoo.com
+* App: Recruitment, Applications pipeline
+* Browser: Chrome (dark mode)
+* Job position: Experienced Developer
+
+*Steps to Reproduce*
+
+# Open Recruitment, then the Applications pipeline of the job position ""Experienced Developer"".
+# Click *New* to open the full form.
+# Enter an applicant name and select the job position.
+# Enter {{abc.com}} in the Email field.
+# Click Save.
+
+*Actual Result*
+The application is saved (it appears as 10 / 10 in the pager and the unsaved-changes icon disappears) with the invalid email {{abc.com}}. No error message and no red highlight on the Email field.
+
+*Expected Result*
+The application is not saved and a clear message states that the email is not valid.
+
+*Additional notes*
+
+* The same behavior was seen earlier with the email {{omarmmb123}} (record 43), so it is reproducible with two different invalid values.
+* This is a separate issue from TFP-1802 (Email field missing from the Quick Create card).",10179,TFP-148,Employee-side,Done,29/Nov/26 4:47 PM
+"Email field is missing from the Quick Create card in the Recruitment pipeline, so the invalid-email validation (TFP-826) cannot be tested",TFP-1802,11867,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,29/Nov/26 4:39 PM,29/Nov/26 7:07 PM,,29/Nov/26 4:42 PM,,0,,,,,"*Linked test case:* TFP-826
+
+*Environment*
+
+* URL: demo1.odoo.com
+* App: Recruitment, Applications pipeline (Kanban)
+* Browser: Chrome (dark mode)
+* Job positions tested: Experienced Developer ({{/odoo/recruitment/3}}) and Marketing and Community Manager ({{/odoo/recruitment/5}})
+
+*Steps to Reproduce*
+
+# Open Recruitment, then the Applications pipeline of a job position.
+# Click the *+* icon of the first stage (*New*).
+# Look at the Quick Create card.
+# Repeat on a second job position.
+
+*Actual Result*
+The card contains only *Applicant's Name* and *Job Position*, with the buttons Add, Edit and Delete. There is no Email field, so the step ""enter an invalid email such as test@"" cannot be performed. Clicking *Edit* creates the record immediately (IDs 43 and 44) and opens the full form with an empty email.
+
+*Expected Result*
+The Quick Create card has an Email field. Entering an invalid email like {{test@}} and clicking Add does not create the application and shows a message that the email is not valid.
+
+*Additional notes*
+
+* Records 43 and 44 were created during testing and should be deleted.
+* Record 43 was created from the *New* button (full form) with the email {{omarmmb123}} and saved without any validation message. This is tracked separately in TFP-1803.",,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,,,,,,,,,,,,,,,,,29/Nov/26 4:42 PM;ug:415e5a5e-c322-40f6-a9f8-5a25e3763bb9;image-20261129-144240.png;https://aya5445010.atlassian.net/rest/api/3/attachment/content/10082,,,{},,0|i000o3:ezm,TFP Sprint 2,,,,,,"29/Nov/26 4:40 PM;712020:464ff431-f744-40b9-95f2-21646060feac;*Linked test case:* TFP-826
+*Priority suggestion:* Medium (Low if the team considers this a design difference)
+
+*Environment*
+
+* URL: demo1.odoo.com
+* App: Recruitment, Applications pipeline (Kanban)
+* Browser: Chrome (dark mode)
+* Job positions tested: Experienced Developer ({{/odoo/recruitment/3}}) and Marketing and Community Manager ({{/odoo/recruitment/5}})
+
+*Steps to Reproduce*
+
+# Open Recruitment, then the Applications pipeline of a job position.
+# Click the *+* icon of the first stage (*New*).
+# Look at the Quick Create card.
+# Repeat on a second job position.
+
+*Actual Result*
+The card contains only *Applicant's Name* and *Job Position*, with the buttons Add, Edit and Delete. There is no Email field, so the step ""enter an invalid email such as test@"" cannot be performed. Clicking *Edit* creates the record immediately (IDs 43 and 44) and opens the full form with an empty email.
+
+*Expected Result*
+The Quick Create card has an Email field. Entering an invalid email like {{test@}} and clicking Add does not create the application and shows a message that the email is not valid.
+
+*Additional notes*
+
+* Records *43* and *44* were created during testing and should be deleted.
+* Record 43 was created from the *New* button (full form) with the email {{omarmmb123}} and was saved without any validation message. This is a separate observation outside the scope of TFP-826 and should be confirmed with the team before logging it as its own bug.
+
+*Attachments to add manually:* screenshot of the Quick Create card (Name + Job Position only), and screenshot of the full form of record 44 (empty email).
+
+!image-20261129-144240.png|width=218,alt=""image-20261129-144240.png""!",10179,TFP-148,Employee-side,Done,29/Nov/26 4:42 PM
+Photo upload on a contact is not saved ,TFP-1565,11630,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,29/Nov/26 3:15 AM,29/Nov/26 4:32 PM,,29/Nov/26 3:33 AM,,0,,,,,"*ID:* BUG for TFP-1494
+
+*Title:* Photo upload on a contact is not saved
+
+*Summary:* On the Odoo demo Contacts app, choosing a photo for a contact shows a local preview but the image is never saved to the record.
+
+*Steps to reproduce:*
+
+# 1. Open https://demo5.odoo.com/odoo/contacts/181 (contact Tagged Person).
+# 2. Click the contact picture (Add Photo) and choose a JPG/PNG image.
+# 3. Wait until the new image is previewed in the form.
+# 4. Click outside the field, then reload the contact page.
+
+*Expected result:* The chosen image is stored and shown as the contact picture on the form and in the contacts list.
+
+*Actual result:* The new image appears only as a local preview. After reloading, the contact still shows the old avatar (initials), so the photo was not saved.
+
+*Environment:* , Windows 10, Google Chrome.
+
+
+
+*Attachments:* none","Odoo demo demo5.odoo.com, Windows 10, Google Chrome",Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,,,,,,,,,,,,,,,,,,,,{},,0|i000m3:00000517czyzzzy,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,29/Nov/26 3:33 AM
+"The ""Help"" link is not highlighted as active on the Help page",TFP-1349,11414,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Samar Shehata,712020:e1c3cf50-83a6-475d-8cb6-ff91b09ade17,Samar Shehata,712020:e1c3cf50-83a6-475d-8cb6-ff91b09ade17,Samar Shehata,712020:e1c3cf50-83a6-475d-8cb6-ff91b09ade17,28/Nov/26 11:42 PM,29/Nov/26 1:44 AM,,29/Nov/26 12:04 AM,,0,,,,,"Related Test Case: TC-85
+Related User Story: US-12 (Acceptance Criteria 2)
+
+Preconditions:
+
+# The website is accessible.
+# The user is logged in.
+
+Steps to Reproduce:
+
+# Open the website in Edge.
+# Click the ""Help"" link in the header.
+# Look at the header links.
+
+Environment: OS: Windows 11. Browser: Edge.
+Expected Result: The ""Help"" link is highlighted as active, like the ""Blog"", ""Appointment"" and ""Jobs"" links on their pages.
+Actual Result: The Help page opens (/helpdesk/customer-care-1/knowledgebase) but no header link is highlighted. The Help link has no active state.
+Severity: Low (UI / usability)
+Priority: Low
+Status: New",,Samar Shehata,712020:e1c3cf50-83a6-475d-8cb6-ff91b09ade17,,,,,,,,,,,,,,TFP-1248,,,28/Nov/26 11:53 PM;ug:2917a8b8-21ef-486d-badb-51fcd93decbf;1-cloud-browser-20261128-215327.png;https://aya5445010.atlassian.net/rest/api/3/attachment/content/10080,,,{},,0|i0001m:uvzzzz,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,29/Nov/26 12:04 AM
+The system did not handle the whitespace and act normally with no issue,TFP-1020,11085,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,28/Nov/26 1:13 PM,29/Nov/26 4:46 PM,,28/Nov/26 1:14 PM,,0,,,,,"Description :  the system should not accept the  whitespace  but when I put whitespace  the system act normally and let me complete . 
+
+Steps to Reproduce :
+
+# Enter whitespace only, then special characters, then a very long name.
+# Check the next arrow and continue if it is enabled.
+
+*Environment:* Chrome (latest), Windows 10 Pro
+
+ *Test Data:* {{ }} (spaces) 
+
+ *Expected Result:* Whitespace-only is rejected. Other values are handled safely with no script execution and no error (accepted or rejected per the policy, which is recorded).   *Actual Result:*  Other values are handled safely with no script execution and no error (accepted or rejected per the policy, which is recorded).    
+
+*Status:* Failed ",,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,,,,,,,,,,,,,,,,,,,,{},,0|i000m3:00000517czshzz,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,28/Nov/26 1:14 PM
+The system did not handle the whitespace and act normally with no issue,TFP-1019,11084,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,28/Nov/26 1:06 PM,29/Nov/26 4:46 PM,,28/Nov/26 1:07 PM,,0,,,,,"Description :  the system should not accept the  whitespace  but when I put whitespace  the system act normally and let me complete . 
+
+Steps to Reproduce :
+
+# Enter whitespace only, then special characters, then a very long name.
+# Check the next arrow and continue if it is enabled.
+
+*Environment:* Chrome (latest), Windows 10 Pro
+
+ *Test Data:* {{ }} (spaces) 
+
+ *Expected Result:* Whitespace-only is rejected. Other values are handled safely with no script execution and no error (accepted or rejected per the policy, which is recorded).   *Actual Result:*  Other values are handled safely with no script execution and no error (accepted or rejected per the policy, which is recorded).    
+
+*Status:* Failed ",,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,,,,,,,,,,,,,,,,,,,,{},,0|i000m3:00000517czshr,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,28/Nov/26 1:07 PM
+"Great Reno Ballon Race event page displays only ""Introduction"" with an empty body",TFP-991,11056,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Samar Shehata,712020:e1c3cf50-83a6-475d-8cb6-ff91b09ade17,Samar Shehata,712020:e1c3cf50-83a6-475d-8cb6-ff91b09ade17,Samar Shehata,712020:e1c3cf50-83a6-475d-8cb6-ff91b09ade17,28/Nov/26 2:51 AM,29/Nov/26 1:44 AM,,28/Nov/26 3:50 AM,,0,,,,,"*Description:*
+When opening the ""Great Reno Ballon Race"" event from the Events page, the event page shows only an ""Introduction"" heading. The event description, dates, and location are not displayed.
+
+*Steps to Reproduce:*
+
+# Open the website in Edge.
+# Click the ""Events"" link in the header.
+# Click on ""Great Reno Ballon Race"".
+
+*Expected Result:*
+The event details page opens with the title, description, start/end dates, location, and the Register button.
+
+*Actual Result:*
+The page displays only the ""Introduction"" heading with an empty area below it. No event details are shown.
+
+*Environment:* Windows 11, Edge
+*Severity:* Medium
+
+!image_2026-11-28_03-47-39.jpg|width=270,alt=""image_2026-11-28_03-47-39.jpg""!",,Samar Shehata,712020:e1c3cf50-83a6-475d-8cb6-ff91b09ade17,,,,,,,,,,,,,,,,,28/Nov/26 3:49 AM;ug:2917a8b8-21ef-486d-badb-51fcd93decbf;image_2026-11-28_03-47-39.jpg;https://aya5445010.atlassian.net/rest/api/3/attachment/content/10074,,,{},,0|i0001m:uvzzzuzzx,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,28/Nov/26 3:50 AM
+"Design Fair Los Angeles event page displays only ""Introduction"" with an empty body",TFP-990,11055,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Samar Shehata,712020:e1c3cf50-83a6-475d-8cb6-ff91b09ade17,Samar Shehata,712020:e1c3cf50-83a6-475d-8cb6-ff91b09ade17,Samar Shehata,712020:e1c3cf50-83a6-475d-8cb6-ff91b09ade17,28/Nov/26 2:49 AM,29/Nov/26 1:44 AM,,28/Nov/26 3:50 AM,,0,,,,,"*Description:*
+When opening the ""Design Fair Los Angeles"" event from the Events page, the event page shows only an ""Introduction"" heading. The event description, dates, and location are not displayed.
+
+*Steps to Reproduce:*
+
+# Open the website in Edge.
+# Click the ""Events"" link in the header.
+# Click on ""Design Fair Los Angeles"".
+
+*Expected Result:*
+The event details page opens with the title, description, start/end dates, location, and the Register button.
+
+*Actual Result:*
+The page opens at {{/event/design-fair-los-angeles-1/page/home-design-fair-los-angeles}} and displays only the ""Introduction"" heading with an empty area below it. No event details are shown.
+
+*Environment:* Windows 11, Edge
+*Severity:* Medium
+
+!image_2026-11-28_03-47-39 (a262d385-0515-4c3b-b4f8-6808011ada75).jpg|width=270,alt=""image_2026-11-28_03-47-39.jpg""!",,Samar Shehata,712020:e1c3cf50-83a6-475d-8cb6-ff91b09ade17,,,,,,,,,,,,,,,,,28/Nov/26 3:49 AM;ug:2917a8b8-21ef-486d-badb-51fcd93decbf;image_2026-11-28_03-47-39.jpg;https://aya5445010.atlassian.net/rest/api/3/attachment/content/10075,,,{},,0|i0001m:uvzzzuzzr,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,28/Nov/26 3:50 AM
+As a user after I logout the Page from page A it must logout from the page B but it stay at the page B with no issue,TFP-761,10826,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,26/Nov/26 11:37 AM,29/Nov/26 4:48 PM,,26/Nov/26 11:39 AM,,0,,,,,"Description : As a user after I logout the Page from page A it must logout from the page B but it stay at the page B with no issue
+
+*Preconditions:* The same user is logged in on two tabs of the same browser (Tab A and Tab B).  
+
+ *Test Steps:*
+
+# In Tab A, click ""Log out"".
+# In Tab B, refresh the page or click any menu.
+
+ *Environment:* Chrome (latest), Windows 10 pro 
+
+ *Expected Result:* Tab B is also logged out and redirected to the login page.   *Actual Result:*  the B page stay in the page 
+
+*Status:* Failed",,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,,,,,,,,,,,,,,,,,,,,{},,0|i000m3:00000517czrhz,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,26/Nov/26 11:39 AM
+As a user after I logout the page and use the back button it should not back me again but after I use the back button I got back in the login page,TFP-760,10825,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,26/Nov/26 11:32 AM,29/Nov/26 4:48 PM,,26/Nov/26 11:33 AM,,0,,,,,"Description : As a user after I logout the page and use the back button it should not back me again but after I use the back button I got back in the login page
+
+Steps to Reproduce : 1- use the logout button in the back office page 
+
+2- use the back button 
+
+*Environment:* Chrome (latest), Windows 10 pro 
+
+ *Test Data: email:*  admin  Password : admin
+
+ *Expected Result:* No Odoo data is shown, and the user is redirected to the login page. 
+
+  *Actual Result:*  user back with no issue ",,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,,,,,,,,,,,,,,,,,,,,{},,0|i000m3:00000517czrhv,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,26/Nov/26 11:33 AM
+Home page main content area is empty and only the header and footer are displayed,TFP-734,10799,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Samar Shehata,712020:e1c3cf50-83a6-475d-8cb6-ff91b09ade17,Samar Shehata,712020:e1c3cf50-83a6-475d-8cb6-ff91b09ade17,Samar Shehata,712020:e1c3cf50-83a6-475d-8cb6-ff91b09ade17,25/Nov/26 6:51 PM,29/Nov/26 1:44 AM,,25/Nov/26 6:52 PM,,0,,,,,"*Description:*
+After opening the website and navigating to the Home page, the area between the header and the footer is empty. No banners, sections, or images are displayed.
+
+*Steps to Reproduce:*
+
+# Open the website in Edge.
+# Click on the ""Home"" link in the header (or open the website's main URL).
+# Observe the area between the header and the footer.
+
+*Expected Result:*
+The Home page content (banners, sections, and images) is displayed with no empty areas or errors.
+
+*Actual Result:*
+The header and footer are displayed correctly, but the main content area between them is empty (blank white space) with no content.",,Samar Shehata,712020:e1c3cf50-83a6-475d-8cb6-ff91b09ade17,,,,,,,,,,,,,,,,,,,,{},,0|i0001m:uvzzzui,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,25/Nov/26 6:52 PM
+After the user change his status to Away and refresh the page the status back to online,TFP-687,10752,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,25/Nov/26 10:43 AM,29/Nov/26 4:52 PM,,25/Nov/26 10:43 AM,,0,,,,,"
+
+*Environment:* Chrome , Windows 10 pro 
+
+*Test Data:* Status: Away
+
+Description : As a user after i change the statues to Away and refresh the page the statues back to online 
+
+Steps to Reproduce :
+
+
+
+# change the status to Away 
+# Refresh the page (F5).
+# Open the user menu and check the status.
+
+
+
+*Expected Result:* The status stays Away after refreshing the page.  
+
+ *Actual Result:* after refresh the page the back to online ",,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,,,,,,,,,,,,,,,,,,,,{},,0|i000m3:00000517czpg,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,25/Nov/26 10:43 AM
+Backup codes are not displayed after activation and user do not have any access to back up code,TFP-622,10687,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,25/Nov/26 8:04 AM,25/Nov/26 8:07 AM,,25/Nov/26 8:07 AM,,0,,,,,"Environment : Chrome , Windows 10 pro , Google Authenticator
+
+Description : after the user activation the 2FA the system should displayed the back up code 
+
+Steps to Reproduce : 1- go to Connection & Security 
+
+2-activatit 2FA 
+
+Expected Result : Backup codes are displayed after activation
+
+Actual Result : Backup codes are not displayed after activation
+Attachments / Evidence",,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,,,,,,,,,,,,,,,,,,,,{},,0|i000ao:u,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,25/Nov/26 8:07 AM
+System accepts passwords without numbers,TFP-532,10597,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,High,Done,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,24/Nov/26 12:53 AM,29/Nov/26 6:46 PM,,24/Nov/26 12:53 AM,,0,Registration,,,,"The Sign up page allows users to register with passwords that do not contain any numeric characters. When entering a password such as ""Abcdefg@hij"" in both Password and Confirm Password fields, the system successfully creates the account instead of rejecting the password and displaying a validation message.
+
+*Steps to Reproduce:*
+
+# Open the Sign up page.
+# Enter {{Abcdefg@hij}} in the Password field.
+# Enter {{Abcdefg@hij}} in the Confirm Password field.
+# Fill in all other required fields correctly.
+# Click Sign up.
+
+*Expected Result:*
+The system should reject the password and display a message stating that at least one number is required. No account should be created.
+
+*Actual Result:*
+The system successfully creates an account using a password without any numbers.
+
+*Severity:* Medium
+
+*Priority:* High
+
+*Test Status:* Failed
+
+!image-20261123-225317.png|width=272,alt=""image-20261123-225317.png""!",,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,,,,,,,,,,,,,,,,TFP-418,24/Nov/26 12:53 AM;ug:415e5a5e-c322-40f6-a9f8-5a25e3763bb9;image-20261123-225317.png;https://aya5445010.atlassian.net/rest/api/3/attachment/content/10072,,,{},,0|i0001k:zzzzt,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,24/Nov/26 12:53 AM
+System accepts passwords without special characters.,TFP-531,10596,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,High,Done,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,24/Nov/26 12:38 AM,29/Nov/26 6:46 PM,,24/Nov/26 12:39 AM,,0,Registration,,,,"The Sign up page allows users to register with passwords that do not contain any special characters. When entering a password such as ""Abcdefg123"" in both Password and Confirm Password fields, the system successfully creates the account instead of rejecting the password and displaying a validation message.
+
+*Steps to Reproduce:*
+
+# Open the Sign up page.
+# Enter {{Abcdefg123}} in the Password field.
+# Enter {{Abcdefg123}} in the Confirm Password field.
+# Fill in all other required fields correctly.
+# Click Sign up.
+
+*Expected Result:*
+The system should reject the password and display a message stating that at least one special character is required. No account should be created.
+
+*Actual Result:*
+The system successfully creates an account using a password without any special characters.
+
+*Severity:* Medium
+
+*Priority:* High
+
+*Test Status:* Failed
+
+!image-20261123-223852.png|width=272,alt=""image-20261123-223852.png""!",,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,,,,,,,,,,,,,,,,TFP-417,24/Nov/26 12:38 AM;ug:415e5a5e-c322-40f6-a9f8-5a25e3763bb9;image-20261123-223852.png;https://aya5445010.atlassian.net/rest/api/3/attachment/content/10071,,,{},,0|i0001k:zzzzm,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,24/Nov/26 12:39 AM
+System accepts passwords without uppercase letters.,TFP-530,10595,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,High,Done,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,24/Nov/26 12:35 AM,29/Nov/26 6:46 PM,,24/Nov/26 12:35 AM,,0,Registration,,,,"The Sign up page allows users to register with passwords that do not contain any uppercase letters. When entering a password such as ""abcd@1234"" in both Password and Confirm Password fields, the system successfully creates the account instead of rejecting the password and displaying a validation message.
+
+*Steps to Reproduce:*
+
+# Open the Sign up page.
+# Enter {{abcd@1234}} in the Password field.
+# Enter {{abcd@1234}} in the Confirm Password field.
+# Fill in all other required fields correctly.
+# Click Sign up.
+
+*Expected Result:*
+The system should reject the password and display a message stating that at least one uppercase letter is required. No account should be created.
+
+*Actual Result:*
+The system successfully creates an account using a password without any uppercase letters.
+
+*Severity:* Medium
+
+*Priority:* High
+
+*Test Status:* Failed 
+
+!image-20261123-223628.png|width=280,alt=""image-20261123-223628.png""!",,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,,,,,,,,,,,,,,,,TFP-416,24/Nov/26 12:36 AM;ug:415e5a5e-c322-40f6-a9f8-5a25e3763bb9;image-20261123-223628.png;https://aya5445010.atlassian.net/rest/api/3/attachment/content/10070,,,{},,0|i0001k:zzzz9,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,24/Nov/26 12:35 AM
+System accepts passwords longer than 16 characters.,TFP-529,10594,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,High,Done,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,24/Nov/26 12:30 AM,29/Nov/26 6:46 PM,,24/Nov/26 12:31 AM,,0,Registration,,,,"*Description:*
+The Sign up page allows users to register with passwords exceeding the required maximum length of 16 characters. The system successfully creates the account instead of rejecting the password and displaying a validation message.
+
+*Steps to Reproduce:*
+
+# Open the Sign up page.
+# Enter a password longer than 16 characters.
+# Enter the same password in the Confirm Password field.
+# Fill in all other required fields correctly.
+# Click Sign up.
+
+*Expected Result:*
+The system should reject passwords longer than 16 characters and display a clear message stating the maximum password length is 16 characters.
+
+*Actual Result:*
+The system successfully creates the account using a password longer than 16 characters.
+
+*Severity:* Medium
+
+*Priority:* High
+
+*Test Status:* Failed",,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,,,,,,,,,,,,,,,,TFP-414,,,,{},,0|i0001k:zzzxi,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,24/Nov/26 12:31 AM
+System accepts passwords shorter than 8 characters,TFP-528,10593,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,High,Done,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,24/Nov/26 12:23 AM,29/Nov/26 6:46 PM,,24/Nov/26 12:27 AM,,0,Registration,,,,"The Sign up page allows users to register with passwords shorter than the required minimum length of 8 characters. When entering a 4-character password such as ""Ab@1"" in both the Password and Confirm Password fields, the system successfully creates the account instead of rejecting the password and displaying a validation message.
+
+*Steps to Reproduce:*
+
+# Open the Sign up page.
+# Enter {{Ab@1}} in the Password field.
+# Enter {{Ab@1}} in the Confirm Password field.
+# Fill in all other required fields correctly.
+# Click Sign up.
+
+*Expected Result:*
+The system should reject the password and display a clear message stating that the minimum password length is 8 characters. No account should be created.
+
+*Actual Result:*
+The system successfully creates an account using a password shorter than 8 characters.
+
+*Severity:* Medium
+
+*Priority:* High
+
+*Test Status:* Failed
+
+!image-20261123-230445.png|width=280,alt=""image-20261123-230445.png""!",,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,,,,,,,,,,,,,,,,TFP-413,24/Nov/26 1:04 AM;ug:415e5a5e-c322-40f6-a9f8-5a25e3763bb9;image-20261123-230445.png;https://aya5445010.atlassian.net/rest/api/3/attachment/content/10073,,,{},,0|i0001k:zzzw,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,24/Nov/26 12:27 AM
+Verify password strength and minimum length,TFP-527,10592,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,High,Done,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,24/Nov/26 12:03 AM,29/Nov/26 6:46 PM,,24/Nov/26 12:04 AM,,0,Registration,,,,"The Sign up page does not enforce a password strength policy or a minimum password length. Very short and weak passwords are accepted and the account is created instead of the password being rejected with a validation message.
+
+*Steps to Reproduce:*
+
+# Open the Sign up page.
+# Enter a very short password (e.g. ""1"") in the Password and Confirm Password fields.
+# Fill in all other required fields correctly.
+# Click Sign up.
+# Repeat with a weak password (e.g. ""12345"").
+
+*Expected Result:*
+The system should reject the password and display a clear message about the minimum length (8 characters) and the password rules. No account should be created.
+
+*Actual Result:*
+The system accepts the password and creates the account.
+
+*Severity:* Medium
+
+*Priority:* High
+
+*Test Status:* Failed
+
+Related bugs: TFP-528 (shorter than 8 characters), TFP-530 (no uppercase), TFP-531 (no special character), TFP-532 (no number).",,omarmmb123,712020:464ff431-f744-40b9-95f2-21646060feac,,,,,,,,,,,,,,,,TFP-413,,,,{},,0|i0001k:zyi,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,24/Nov/26 12:04 AM
+"Refreshing the page after login shows ""Not Found"" at /web/database/selector (TC_LOGIN_07 failed)",TFP-526,10591,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,High,Done,Omr Fahemm,712020:34d1eed5-11b0-4c4d-848c-fd5ef00fa023,Omr Fahemm,712020:34d1eed5-11b0-4c4d-848c-fd5ef00fa023,Omr Fahemm,712020:34d1eed5-11b0-4c4d-848c-fd5ef00fa023,23/Nov/26 11:39 PM,29/Nov/26 6:27 PM,,23/Nov/26 11:43 PM,,0,bug,login,session,,"*Found in:* TC_LOGIN_07 (TFP-485), story TFP-3
+
+*Environment*
+Windows 11, Chrome (latest), Odoo demo site. The screenshot shows demo4.odoo.com, but TC_LOGIN_07 lists demo1.odoo.com. To be confirmed.
+
+*Description*
+After logging in with valid credentials, refreshing the page (F5) does not keep the user logged in. The browser ends up on /web/database/selector with a ""Not Found"" error page instead of the user's account page.
+
+*Steps to Reproduce*
+
+# Open the Login page.
+# Log in with valid credentials (test.user@example.com / Test1234Ab).
+# Press F5 to refresh the page.
+
+*Expected Result*
+The user stays logged in and the same page reloads.
+
+*Actual Result*
+The browser goes to [https://demo4.odoo.com/web/database/selector|https://demo4.odoo.com/web/database/selector|smart-link] and shows a ""Not Found"" page: ""The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again."" The user does not stay on their account page.
+
+*Attachments / Evidence*
+Screenshot of the Not Found page (to be attached).
+
+*Notes for investigation*
+Check whether this also happens on other pages and in an incognito window, and whether the session cookie is still present after the refresh.
+
+!image-20261123-214424.png|width=278,alt=""image-20261123-214424.png""!",,Omr Fahemm,712020:34d1eed5-11b0-4c4d-848c-fd5ef00fa023,,,,,,,,,,,,,,,,TFP-485,23/Nov/26 11:43 PM;ug:1bd75dad-8b5f-4826-85b4-0ec37e29b7f9;image-20261123-214356.png;https://aya5445010.atlassian.net/rest/api/3/attachment/content/10068,23/Nov/26 11:44 PM;ug:1bd75dad-8b5f-4826-85b4-0ec37e29b7f9;image-20261123-214424.png;https://aya5445010.atlassian.net/rest/api/3/attachment/content/10069,,{},,0|i0001m:cm,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,23/Nov/26 11:43 PM
+Dashboard Displays Incorrect Data After Refreshing,TFP-374,10439,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,High,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,21/Nov/26 10:11 PM,01/Dec/26 10:58 PM,,27/Nov/26 2:38 PM,,0,,,,,"*Environment:* OS: Windows 10. Browser: Brave.
+
+*Description:* The Accounting Dashboard may display missing, outdated, or inconsistent information after refreshing the browser page.
+
+*Steps to Reproduce:*
+
+# Go to the Accounting module.
+# Open the Dashboard.
+# Review the displayed financial summaries and dashboard cards.
+# Refresh the browser page.
+# Wait for the dashboard to finish loading.
+# Compare the displayed information before and after refreshing.
+
+*Expected Result:* The dashboard should reload successfully and display accurate and consistent information.
+
+*Actual Result:* Some dashboard information may disappear, become outdated, or display inconsistently after refreshing.
+
+*Attachments / Evidence:* Not provided.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-270,,,,{},,0|i000mv:zzzzyr,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,27/Nov/26 2:38 PM
+Upload Accepts Unsupported File Formats,TFP-373,10438,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,21/Nov/26 10:11 PM,01/Dec/26 10:58 PM,,27/Nov/26 2:38 PM,,0,,,,,"*Environment:* OS: Windows 10. Browser: Brave.
+
+*Description:* The Expense or Purchases upload functionality may accept unsupported file formats instead of displaying an appropriate validation message.
+
+*Steps to Reproduce:*
+
+# Go to the Accounting module.
+# Open the Dashboard.
+# Locate the Expense or Purchases card.
+# Click Upload.
+# Select a file with an unsupported format.
+# Attempt to upload the file.
+
+*Expected Result:* The system should reject unsupported file formats and display a clear validation message explaining the accepted formats.
+
+*Actual Result:* The system may accept an unsupported file format or fail to display an appropriate validation message.
+
+*Attachments / Evidence:* Not provided.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-270,,,,{},,0|i000mv:zz9,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,27/Nov/26 2:38 PM
+Dashboard Navigation Buttons Do Not Open the Correct Sections,TFP-372,10437,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,21/Nov/26 10:10 PM,01/Dec/26 10:58 PM,,27/Nov/26 2:38 PM,,0,,,,,"*Environment:* OS: Windows 10. Browser: Brave.
+
+*Description:* Dashboard navigation buttons may redirect users to incorrect sections or fail to open the intended pages.
+
+*Steps to Reproduce:*
+
+# Go to the Accounting module.
+# Open the Dashboard.
+# Click the Transactions button under Cash.
+# Return to the Dashboard.
+# Click the Transactions button under Bank.
+# Repeat the process with other dashboard navigation buttons.
+# Observe the destination of each action.
+
+*Expected Result:* Each dashboard button should navigate to its corresponding section or open the appropriate form.
+
+*Actual Result:* One or more navigation buttons may open an incorrect section or fail to respond.
+
+*Attachments / Evidence:* Not provided.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-270,,,,{},,0|i000mv:zzzzy9,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,27/Nov/26 2:38 PM
+Dashboard Search Returns Incorrect Results,TFP-371,10436,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,21/Nov/26 10:10 PM,01/Dec/26 10:58 PM,,27/Nov/26 2:38 PM,,0,,,,,"*Environment:* OS: Windows 10. Browser: Brave.
+
+*Description:* The dashboard search functionality may return irrelevant results or fail to display existing dashboard items when searching by their names.
+
+*Steps to Reproduce:*
+
+# Go to the Accounting module.
+# Open the Dashboard.
+# Click the search bar.
+# Enter the name of an existing dashboard item, such as Invoices or Expenses.
+# Review the displayed search results.
+# Repeat the process using another existing dashboard item.
+
+*Expected Result:* The search functionality should display relevant results matching the entered search term.
+
+*Actual Result:* The search may return irrelevant results or fail to display matching dashboard items.
+
+*Attachments / Evidence:* Not provided.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-270,,,,{},,0|i000mv:t,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,27/Nov/26 2:38 PM
+Dashboard Cards Become Misaligned at Different Screen Resolutions,TFP-370,10435,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Low,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,21/Nov/26 10:09 PM,01/Dec/26 10:58 PM,,27/Nov/26 2:38 PM,,0,,,,,"*Environment:* OS: Windows 10. Browser: Brave.
+
+*Description:* Dashboard cards and their internal elements may become misaligned or overlap when the browser window size or screen resolution changes.
+
+*Steps to Reproduce:*
+
+# Go to the Accounting module.
+# Open the Dashboard.
+# Change the browser window size.
+# Zoom in and out using the browser zoom controls.
+# Inspect the alignment of dashboard cards, buttons, charts, and text.
+
+*Expected Result:* All dashboard elements should remain properly aligned and readable across different screen sizes and browser zoom levels.
+
+*Actual Result:* Some dashboard elements may become misaligned, overlap, or display incorrectly.
+
+*Attachments / Evidence:* Not provided.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-270,,,,{},,0|i000mv:zzzzyi,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,27/Nov/26 2:38 PM
+Financial Charts Display Incorrect Data,TFP-369,10434,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,High,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,21/Nov/26 10:08 PM,01/Dec/26 10:57 PM,,27/Nov/26 2:38 PM,,0,,,,,"*Environment:* OS: Windows 10. Browser: Microsoft Edge.
+
+*Description:* The financial charts on the Accounting Dashboard may display values that do not match the actual financial records.
+
+*Steps to Reproduce:*
+
+# Go to the Accounting module.
+# Open the Dashboard.
+# Locate the Sales, Purchases, or Bank chart.
+# Open the corresponding financial records.
+# Compare the displayed chart information with the actual records.
+# Create or modify a transaction and check whether the chart updates.
+
+*Expected Result:* The charts should accurately represent the corresponding financial records and reflect any relevant updates.
+
+*Actual Result:* The charts may display incorrect or outdated financial information.
+
+*Attachments / Evidence:* Not provided.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-270,,,,{},,0|i000mv:b,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,27/Nov/26 2:38 PM
+Dashboard Cards Display Incomplete Information,TFP-368,10433,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,21/Nov/26 10:08 PM,01/Dec/26 10:57 PM,,27/Nov/26 2:38 PM,,0,,,,,"*Environment:* OS: Windows 10. Browser: Microsoft Edge.
+
+*Description:* Some dashboard cards, such as Salaries and Point of Sale Closing, appear to display incomplete information, with large empty areas and limited visible content.
+
+*Steps to Reproduce:*
+
+# Go to the Accounting module.
+# Open the Dashboard.
+# Locate the Salaries card.
+# Locate the Point of Sale Closing card.
+# Check whether the available information and actions are displayed correctly.
+
+*Expected Result:* Each dashboard card should display all relevant information and available actions according to its functionality and existing records.
+
+*Actual Result:* Some dashboard cards may display incomplete information or unexpected empty areas.
+
+*Attachments / Evidence:* Not provided.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-270,,,,{},,0|i000mv:4,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,27/Nov/26 2:38 PM
+Financial Summary Does Not Update After Creating a Transaction,TFP-367,10432,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,High,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,21/Nov/26 10:07 PM,01/Dec/26 10:57 PM,,27/Nov/26 2:38 PM,,0,,,,,"*Environment:* OS: Windows 10. Browser: Brave.
+
+*Description:* The financial summary values on the Accounting Dashboard may not update after creating or modifying a financial transaction.
+
+*Steps to Reproduce:*
+
+# Go to the Accounting module.
+# Open the Dashboard.
+# Note the current value of the Invoices, Expenses, Cash, Receivable, or Payable summary.
+# Create a new transaction related to one of these sections.
+# Return to the Dashboard.
+# Refresh the page.
+# Check the updated financial summary.
+
+*Expected Result:* The financial summary should reflect the latest transaction data.
+
+*Actual Result:* The financial summary may continue displaying the previous values after the transaction is created.
+
+*Attachments / Evidence:* Not provided.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-270,,,,{},,0|i000mv:zm,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,27/Nov/26 2:38 PM
+Favorites Filter Remains Active Unexpectedly,TFP-366,10431,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,21/Nov/26 10:06 PM,01/Dec/26 10:57 PM,,27/Nov/26 2:38 PM,,0,,,,,"*Environment:* OS: Windows 10. Browser: Brave.
+
+*Description:* The Favorites filter remains active when accessing the Accounting Dashboard, potentially causing some dashboard cards to be hidden unexpectedly.
+
+*Steps to Reproduce:*
+
+# Go to the Accounting module.
+# Open the Dashboard.
+# Activate the Favorites filter.
+# Navigate to another module.
+# Return to the Accounting Dashboard.
+# Check whether the Favorites filter is still active.
+
+*Expected Result:* The Favorites filter should behave according to the intended filter settings and user preferences.
+
+*Actual Result:* The Favorites filter may remain active unexpectedly, causing the dashboard to display only favorited items.
+
+*Attachments / Evidence:* Not provided.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-270,,,,{},,0|i000mv:zzzzz9,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,27/Nov/26 2:38 PM
+Dashboard pagination count inconsistency,TFP-365,10430,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Low,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,21/Nov/26 10:02 PM,01/Dec/26 10:57 PM,,27/Nov/26 2:38 PM,,0,,,,,"*Environment:* OS: Windows 10. Browser: Microsoft Edge.
+
+*Description:* The dashboard pagination counter displays ""1-9 / 9"" while multiple dashboard cards and sections are displayed on the page. This may cause confusion about the actual number of available dashboard items.
+
+*Steps to Reproduce:*
+
+# Go to the Accounting module.
+# Open the Dashboard.
+# Locate the pagination counter at the top-right corner.
+# Count the available dashboard cards.
+# Compare the number of displayed cards with the pagination counter.
+
+*Expected Result:* The pagination counter accurately reflects the number of available dashboard items.
+
+*Actual Result:* The pagination counter may display an incorrect number of available dashboard items.
+
+*Attachments / Evidence:* Not provided.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-270,,,,{},,0|i000mu:i,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,27/Nov/26 2:38 PM
+Search with a <script> tag input redirects to a “Not Found” error page instead of showing “No results found”,TFP-338,10403,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Samar Shehata,712020:e1c3cf50-83a6-475d-8cb6-ff91b09ade17,Samar Shehata,712020:e1c3cf50-83a6-475d-8cb6-ff91b09ade17,Samar Shehata,712020:e1c3cf50-83a6-475d-8cb6-ff91b09ade17,20/Nov/26 10:08 PM,29/Nov/26 1:44 AM,,21/Nov/26 12:02 AM,,0,,,,,"*Description:* After entering {{<script>alert(1)</script>}} in the search field and pressing Enter, the user is redirected to a “Not Found” error page instead of seeing “No results found”.
+
+*Steps to Reproduce:*
+
+# Log in to the website.
+# Click on the search icon in the header.
+# Enter {{<script>alert(1)</script>}} in the search field.
+# Press Enter.
+
+*Expected Result:*
+The input is handled as plain text, no script is executed, and the “No results found” message (or the search results page) is displayed with no error page.
+
+*Actual Result:*
+No alert is executed, but the user is redirected to a “Not Found” error page with the message “No database is selected and the requested URL is not server-wide.” Searching with a normal keyword works correctly and shows “No results found”.
+
+!image-20261120-200932.png|width=162,alt=""image-20261120-200932.png""!",,Samar Shehata,712020:e1c3cf50-83a6-475d-8cb6-ff91b09ade17,,,,,,,,,,,,,,,,,20/Nov/26 10:10 PM;ug:2917a8b8-21ef-486d-badb-51fcd93decbf;image-20261120-200932.png;https://aya5445010.atlassian.net/rest/api/3/attachment/content/10067,,,{},,0|i0001m:uvyi,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,21/Nov/26 12:02 AM
+Order Status Screen fails to open,TFP-292,10357,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,High,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,17/Nov/26 8:28 PM,01/Dec/26 10:57 PM,,27/Nov/26 2:38 PM,,0,,,,,"*Environment:* Not recorded. Confirm the operating system and browser during reproduction.
+
+*Description:* Order Status Screen fails to open. The reported behavior needs to be reproduced and confirmed in the Accounting Dashboard.
+
+*Steps to Reproduce:*
+
+# Log in to Odoo with an employee account that has access to the Accounting Dashboard.
+# Open the Accounting Dashboard.
+# Locate the feature related to: Order Status Screen fails to open.
+# Perform the relevant action and observe the result.
+# Repeat the action to confirm whether the behavior is reproducible.
+
+*Expected Result:* The Accounting Dashboard should behave correctly, and the relevant information or screen should be displayed as intended.
+
+*Actual Result:* Not recorded. Reproduce the issue and enter the exact observed behavior before treating this as a confirmed defect.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-269,,,,{},,0|i000mn:w,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,27/Nov/26 2:38 PM
+Preparation Screen fails to open,TFP-291,10356,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,High,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,17/Nov/26 8:28 PM,01/Dec/26 10:57 PM,,27/Nov/26 2:38 PM,,0,,,,,"*Environment:* Not recorded. Confirm the operating system and browser during reproduction.
+
+*Description:* Preparation Screen fails to open. The reported behavior needs to be reproduced and confirmed in the Accounting Dashboard.
+
+*Steps to Reproduce:*
+
+# Log in to Odoo with an employee account that has access to the Accounting Dashboard.
+# Open the Accounting Dashboard.
+# Locate the feature related to: Preparation Screen fails to open.
+# Perform the relevant action and observe the result.
+# Repeat the action to confirm whether the behavior is reproducible.
+
+*Expected Result:* The Accounting Dashboard should behave correctly, and the relevant information or screen should be displayed as intended.
+
+*Actual Result:* Not recorded. Reproduce the issue and enter the exact observed behavior before treating this as a confirmed defect.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-269,,,,{},,0|i000mn:xi,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,27/Nov/26 2:38 PM
+Average preparation time displays an incorrect value,TFP-290,10355,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,High,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,17/Nov/26 8:28 PM,01/Dec/26 10:57 PM,,27/Nov/26 2:38 PM,,0,,,,,"*Environment:* Not recorded. Confirm the operating system and browser during reproduction.
+
+*Description:* Average preparation time displays an incorrect value. The reported behavior needs to be reproduced and confirmed in the Accounting Dashboard.
+
+*Steps to Reproduce:*
+
+# Log in to Odoo with an employee account that has access to the Accounting Dashboard.
+# Open the Accounting Dashboard.
+# Locate the feature related to: Average preparation time displays an incorrect value.
+# Perform the relevant action and observe the result.
+# Repeat the action to confirm whether the behavior is reproducible.
+
+*Expected Result:* The Accounting Dashboard should behave correctly, and the relevant information or screen should be displayed as intended.
+
+*Actual Result:* Not recorded. Reproduce the issue and enter the exact observed behavior before treating this as a confirmed defect.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-269,,,,{},,0|i000mn:zw,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,27/Nov/26 2:38 PM
+Grid/List view switching does not work,TFP-289,10354,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,17/Nov/26 8:28 PM,01/Dec/26 10:46 PM,,27/Nov/26 2:38 PM,,0,,,,,"*Environment:* Not recorded. Confirm the operating system and browser during reproduction.
+
+*Description:* Grid/List view switching does not work. The reported behavior needs to be reproduced and confirmed in the Kitchen Display.
+
+*Steps to Reproduce:*
+
+# Log in to Odoo with an employee account that has access to the Kitchen Display.
+# Open the Kitchen Display.
+# Locate the feature related to: Grid/List view switching does not work.
+# Perform the relevant action and observe the result.
+# Repeat the action to confirm whether the behavior is reproducible.
+
+*Expected Result:* The Kitchen Display should behave correctly, and the relevant information or screen should be displayed as intended.
+
+*Actual Result:* Not recorded. Reproduce the issue and enter the exact observed behavior before treating this as a confirmed defect.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-269,,,,{},,0|i000mn:zxi,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,27/Nov/26 2:38 PM
+Incorrect number of orders is displayed,TFP-288,10353,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,High,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,17/Nov/26 8:28 PM,01/Dec/26 10:46 PM,,27/Nov/26 2:38 PM,,0,,,,,"*Environment:* Not recorded. Confirm the operating system and browser during reproduction.
+
+*Description:* Incorrect number of orders is displayed. The reported behavior needs to be reproduced and confirmed in the Kitchen Display.
+
+*Steps to Reproduce:*
+
+# Log in to Odoo with an employee account that has access to the Kitchen Display.
+# Open the Kitchen Display.
+# Locate the feature related to: Incorrect number of orders is displayed.
+# Perform the relevant action and observe the result.
+# Repeat the action to confirm whether the behavior is reproducible.
+
+*Expected Result:* The Kitchen Display should behave correctly, and the relevant information or screen should be displayed as intended.
+
+*Actual Result:* Not recorded. Reproduce the issue and enter the exact observed behavior before treating this as a confirmed defect.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-269,,,,{},,0|i000mn:y9,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,27/Nov/26 2:38 PM
+Search returns unrelated records,TFP-287,10352,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,17/Nov/26 8:27 PM,01/Dec/26 10:46 PM,,27/Nov/26 2:38 PM,,0,,,,,"*Environment:* Not recorded. Confirm the operating system and browser during reproduction.
+
+*Description:* Search returns unrelated records. The reported behavior needs to be reproduced and confirmed in the Kitchen Display.
+
+*Steps to Reproduce:*
+
+# Log in to Odoo with an employee account that has access to the Kitchen Display.
+# Open the Kitchen Display.
+# Locate the feature related to: Search returns unrelated records.
+# Perform the relevant action and observe the result.
+# Repeat the action to confirm whether the behavior is reproducible.
+
+*Expected Result:* The Kitchen Display should behave correctly, and the relevant information or screen should be displayed as intended.
+
+*Actual Result:* Not recorded. Reproduce the issue and enter the exact observed behavior before treating this as a confirmed defect.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-269,,,,{},,0|i000mn:zm,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,27/Nov/26 2:38 PM
+Incorrect order status is displayed,TFP-286,10351,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,High,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,17/Nov/26 8:27 PM,01/Dec/26 10:46 PM,,27/Nov/26 2:38 PM,,0,,,,,"*Environment:* Not recorded. Confirm the operating system and browser during reproduction.
+
+*Description:* Incorrect order status is displayed. The reported behavior needs to be reproduced and confirmed in the Kitchen Display.
+
+*Steps to Reproduce:*
+
+# Log in to Odoo with an employee account that has access to the Kitchen Display.
+# Open the Kitchen Display.
+# Locate the feature related to: Incorrect order status is displayed.
+# Perform the relevant action and observe the result.
+# Repeat the action to confirm whether the behavior is reproducible.
+
+*Expected Result:* The Kitchen Display should behave correctly, and the relevant information or screen should be displayed as intended.
+
+*Actual Result:* Not recorded. Reproduce the issue and enter the exact observed behavior before treating this as a confirmed defect.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-269,,,,{},,0|i000mn:yi,TFP Sprint 2,,,,,,,10179,TFP-148,Employee-side,Done,27/Nov/26 2:38 PM
+Deleted address still appears,TFP-268,10333,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,17/Nov/26 8:00 PM,01/Dec/26 10:56 PM,,27/Nov/26 2:38 PM,,0,,,,,"*Description:* After deleting a saved address from the My Account > Addresses page, the deleted address continues to appear in the address list.
+
+*Steps to Reproduce:*
+
+# Log in to the Odoo website.
+# Open *My Account*.
+# Navigate to *Addresses*.
+# Delete one of the saved addresses.
+# Check the addresses list again.
+# Refresh the page and check whether the deleted address is still displayed.
+
+*Expected Result:* The deleted address is removed from the addresses list and remains absent after refreshing the page.
+
+*Actual Result:* The deleted address still appears in the addresses list after the deletion action.
+
+*Attachments / Evidence:* No bug-specific screenshot or recording was provided.","OS: Windows 10
+Browser: Brave",Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-228,,,,{},,0|i000am:zzzzzzzzzw,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,27/Nov/26 2:38 PM
+Updated address is not saved,TFP-267,10332,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,17/Nov/26 8:00 PM,01/Dec/26 10:56 PM,,27/Nov/26 2:38 PM,,0,,,,,"*Environment:* OS: Windows 10. Browser: Microsoft Edge.
+
+*Description:* Updated address is not saved.
+
+*Steps to Reproduce:*
+
+# Log in
+# open Addresses
+# edit an existing address
+# change a field and save
+# revisit the address.
+
+*Expected Result:* The edited address should be saved and display the updated information.
+
+*Actual Result:* Updated address information is not saved, as reported in this issue.
+
+*Attachments / Evidence:* Add screenshots, screen recording, or relevant logs showing the issue. Evidence has not been attached here.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-228,,,,{},,0|i000am:zzzzzzzzzxi,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,27/Nov/26 2:38 PM
+Invalid email format is accepted,TFP-266,10331,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,17/Nov/26 8:00 PM,01/Dec/26 10:56 PM,,27/Nov/26 2:38 PM,,0,,,,,"*Environment:* OS: Windows 10. Browser: Microsoft Edge.
+
+*Description:* Invalid email format is accepted.
+
+*Steps to Reproduce:*
+
+# Log in
+# open Addresses
+# enter an invalid email format in the email field and submit.
+
+*Expected Result:* The invalid email format should be rejected with validation feedback.
+
+*Actual Result:* An invalid email format is accepted, as reported in this issue.
+
+*Attachments / Evidence:* Add screenshots, screen recording, or relevant logs showing the issue. Evidence has not been attached here.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-228,,,,{},,0|i000am:zzzzzzzzxi,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,27/Nov/26 2:38 PM
+Empty required fields are accepted,TFP-265,10330,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,17/Nov/26 8:00 PM,01/Dec/26 10:56 PM,,27/Nov/26 2:38 PM,,0,,,,,"*Environment:* OS: Windows 10. Browser: Microsoft Edge.
+
+*Description:* Empty required fields are accepted.
+
+*Steps to Reproduce:*
+
+# Log in
+# open Addresses
+# select Add Address
+# leave required fields empty and submit.
+
+*Expected Result:* Required fields should be validated and submission prevented.
+
+*Actual Result:* Empty required fields are accepted, as reported in this issue.
+
+*Attachments / Evidence:* Add screenshots, screen recording, or relevant logs showing the issue. Evidence has not been attached here.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-228,,,,{},,0|i000am:zzzzzzzzd,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,27/Nov/26 2:38 PM
+Address cannot be added,TFP-264,10329,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,High,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,17/Nov/26 7:59 PM,01/Dec/26 10:56 PM,,27/Nov/26 2:38 PM,,0,,,,,"*Environment:* OS: Windows 10. Browser: Microsoft Edge.
+
+*Description:* Address cannot be added.
+
+*Steps to Reproduce:*
+
+# Log in
+# open My Account
+# select Addresses
+# complete the address form with valid test data and save.
+
+*Expected Result:* The new address should be saved and displayed.
+
+*Actual Result:* An address cannot be added, as reported in this issue.
+
+*Attachments / Evidence:* Add screenshots, screen recording, or relevant logs showing the issue. Evidence has not been attached here.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-228,,,,{},,0|i000am:zzzzzzzz9,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,27/Nov/26 2:38 PM
+Incorrect order total,TFP-263,10328,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,High,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,17/Nov/26 7:58 PM,01/Dec/26 10:56 PM,,27/Nov/26 2:37 PM,,0,,,,,"*Environment:* OS: Windows 10. Browser: Microsoft Edge.
+
+*Description:* Incorrect order total.
+
+*Steps to Reproduce:*
+
+# Log in
+# open Your Orders
+# select an order and compare the displayed total with the order record.
+
+*Expected Result:* The order total should match the order record.
+
+*Actual Result:* An incorrect order total is displayed, as reported in this issue.
+
+*Attachments / Evidence:* Add screenshots, screen recording, or relevant logs showing the issue. Evidence has not been attached here",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-217,,,,{},,0|i000am:zzzzzzz9,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,27/Nov/26 2:37 PM
+Order details page fails to open,TFP-262,10327,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,High,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,17/Nov/26 7:57 PM,01/Dec/26 10:56 PM,,27/Nov/26 2:38 PM,,0,,,,,"*Environment:* OS: Windows 10. Browser: Microsoft Edge.
+
+*Description:* Order details page fails to open.
+
+*Steps to Reproduce:*
+
+# Log in
+# open Your Orders
+# select an order to open its details.
+
+*Expected Result:* The selected order's details page should open successfully.
+
+*Actual Result:* The order details page fails to open, as reported in this issue.
+
+*Attachments / Evidence:* Add screenshots, screen recording, or relevant logs showing the issue. Evidence has not been attached here.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-217,,,,{},,0|i000am:zzzzzzzyi,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,27/Nov/26 2:38 PM
+Incorrect order status,TFP-261,10326,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,High,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,17/Nov/26 7:57 PM,01/Dec/26 10:56 PM,,27/Nov/26 1:44 PM,,0,,,,,"*Environment:* OS: Windows 10. Browser: Microsoft Egde.
+
+*Description:* Incorrect order status.
+
+*Steps to Reproduce:*
+
+# Log in
+# open Your Orders
+# locate an order and compare its displayed status with its record.
+
+*Expected Result:* The displayed order status should match the order record.
+
+*Actual Result:* An incorrect order status is displayed, as reported in this issue.
+
+*Attachments / Evidence:* Add screenshots, screen recording, or relevant logs showing the issue. Evidence has not been attached here.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-217,,,,{},,0|i000am:zzzzzzwi,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,27/Nov/26 1:44 PM
+Orders are not displayed,TFP-260,10325,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,High,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,17/Nov/26 7:57 PM,01/Dec/26 10:56 PM,,27/Nov/26 1:44 PM,,0,,,,,"*Environment:* OS: Windows 10. Browser: Microsoft Edge.
+
+*Description:* Orders are not displayed.
+
+*Steps to Reproduce:*
+
+# Log in
+# open My Account
+# select Your Orders and review the order list.
+
+*Expected Result:* The logged-in user's orders should be displayed, or an appropriate empty state shown.
+
+*Actual Result:* Orders are not displayed, as reported in this issue.
+
+*Attachments / Evidence:* Add screenshots, screen recording, or relevant logs showing the issue. Evidence has not been attached here.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-217,,,,{},,0|i000am:zzzzzzm,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,27/Nov/26 1:44 PM
+User can access another customer's invoice,TFP-259,10324,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Highest,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,17/Nov/26 7:55 PM,01/Dec/26 10:56 PM,,27/Nov/26 1:44 PM,,0,,,,,"*Environment:* OS: Windows 10. Browser: Microsoft Edge.
+
+*Description:* User can access another customer's invoice.
+
+*Steps to Reproduce:*
+
+# Log in as a test user
+# attempt to access another test user's invoice using its direct link.
+
+*Expected Result:* Access to another user's invoice should be denied; no private invoice details should be exposed.
+
+*Actual Result:* Access to another customer's invoice is reported as possible in this issue.
+
+*Attachments / Evidence:* Add screenshots, screen recording, or relevant logs showing the issue. Evidence has not been attached here.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-206,,,,{},,0|i000am:zzzzzz9,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,27/Nov/26 1:44 PM
+Invoice download fails,TFP-258,10323,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,High,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,17/Nov/26 7:55 PM,01/Dec/26 10:56 PM,,27/Nov/26 1:44 PM,,0,,,,,"*Environment:* OS: Windows 10. Browser: Microsoft Edge.
+
+*Description:* Invoice download fails.
+
+*Steps to Reproduce:*
+
+# Log in
+# open Your Invoices
+# select an invoice and click its Download option.
+
+*Expected Result:* The invoice file should download successfully and be accessible.
+
+*Actual Result:* Invoice download fails, as reported in this issue.
+
+*Attachments / Evidence:* Add screenshots, screen recording, or relevant logs showing the issue. Evidence has not been attached here.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-206,,,,{},,0|i000am:zzzzzxi,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,27/Nov/26 1:44 PM
+Incorrect invoice amount,TFP-257,10322,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,High,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,17/Nov/26 7:55 PM,01/Dec/26 10:56 PM,,27/Nov/26 1:44 PM,,0,,,,,"*Environment:* OS: Windows 10. Browser: Microsoft Edge.
+
+*Description:* Incorrect invoice amount.
+
+*Steps to Reproduce:*
+
+# Log in
+# open Your Invoices
+# locate an invoice and compare its displayed amount with the invoice record.
+
+*Expected Result:* The amount and currency should match the invoice record.
+
+*Actual Result:* An incorrect invoice amount is displayed, as reported in this issue.
+
+*Attachments / Evidence:* Add screenshots, screen recording, or relevant logs showing the issue. Evidence has not been attached here.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-206,,,,{},,0|i000am:zzzzzk,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,27/Nov/26 1:44 PM
+Invoice details are not displayed,TFP-256,10321,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,High,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,17/Nov/26 7:55 PM,01/Dec/26 10:56 PM,,27/Nov/26 1:44 PM,,0,,,,,"*Environment:* OS: Windows 10. Browser: Microsoft Edge.
+
+*Description:* Invoice details are not displayed.
+
+*Steps to Reproduce:*
+
+# Log in
+# open My Account
+# select Your Invoices
+# open an invoice and review its details.
+
+*Expected Result:* The selected invoice's details should be displayed.
+
+*Actual Result:* Invoice details are not displayed, as reported in this issue.
+
+*Attachments / Evidence:* Add screenshots, screen recording, or relevant logs showing the issue. Evidence has not been attached here.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-206,,,,{},,0|i000am:zzzzxi,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,27/Nov/26 1:44 PM
+Deleted payment method still appears,TFP-255,10320,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,17/Nov/26 7:52 PM,01/Dec/26 10:55 PM,,27/Nov/26 1:43 PM,,0,,,,,"*Environment:* OS: Windows 10. Browser: Microsoft Edge.
+
+*Description:* Deleted payment method still appears.
+
+*Steps to Reproduce:*
+
+# Log in
+# open Payment Methods
+# delete a saved method
+# refresh the page and review the list.
+
+*Expected Result:* The deleted payment method should remain absent after refreshing.
+
+*Actual Result:* The deleted payment method still appears, as reported in this issue.
+
+*Attachments / Evidence:* Add screenshots, screen recording, or relevant logs showing the issue. Evidence has not been attached here.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-129,,,,{},,0|i000am:zzt,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,27/Nov/26 1:43 PM
+Invalid payment information is accepted,TFP-254,10319,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,17/Nov/26 7:52 PM,01/Dec/26 10:55 PM,,27/Nov/26 1:43 PM,,0,,,,,"*Environment:* OS: Windows 10. Browser: Microsoft Edge.
+
+*Description:* Invalid payment information is accepted.
+
+*Steps to Reproduce:*
+
+# Log in
+# open Payment Methods
+# enter invalid payment information and submit.
+
+*Expected Result:* Invalid payment information should be rejected with validation feedback.
+
+*Actual Result:* Invalid payment information is accepted, as reported in this issue.
+
+*Attachments / Evidence:* Add screenshots, screen recording, or relevant logs showing the issue. Evidence has not been attached here.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-129,,,,{},,0|i000am:zzk,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,27/Nov/26 1:43 PM
+Payment method cannot be added,TFP-253,10318,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,High,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,17/Nov/26 7:51 PM,01/Dec/26 10:55 PM,,27/Nov/26 1:43 PM,,0,,,,,"*Environment:* OS: Windows 10. Browser: Microsoft Edge.
+
+*Description:* Payment method cannot be added.
+
+*Steps to Reproduce:*
+
+# Log in
+# open Payment Methods
+# complete the required fields using valid test data and submit.
+
+*Expected Result:* The payment method should be saved and displayed in the list.
+
+*Actual Result:* The payment method cannot be added, as reported in this issue.
+
+*Attachments / Evidence:* Add screenshots, screen recording, or relevant logs showing the issue. Evidence has not been attached here.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-129,,,,{},,0|i000am:zzm,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,27/Nov/26 1:43 PM
+Saved payment methods are not displayed,TFP-252,10317,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,17/Nov/26 7:51 PM,01/Dec/26 10:55 PM,,27/Nov/26 1:43 PM,,0,,,,,"*Environment:* OS: Windows 10. Browser: Microsoft Edge.
+
+*Description:* Saved payment methods are not displayed.
+
+*Steps to Reproduce:*
+
+# Log in
+# open My Account
+# select Payment Methods and review the list.
+
+*Expected Result:* Saved payment methods associated with the logged-in user should be displayed.
+
+*Actual Result:* Saved payment methods are not displayed, as reported in this issue.
+
+*Attachments / Evidence:* Add screenshots, screen recording, or relevant logs showing the issue. Evidence has not been attached here.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-129,,,,{},,0|i000am:zw,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,27/Nov/26 1:43 PM
+Incorrect navigation between account sections,TFP-251,10316,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,17/Nov/26 7:47 PM,01/Dec/26 10:55 PM,,27/Nov/26 1:43 PM,,0,,,,,"*Environment:* OS: Windows 10. Browser: Microsoft Edge.
+
+*description:* Incorrect navigation between account sections.
+
+*Steps to Reproduce:*
+
+# Log in
+# open My Account
+# select the affected account section and observe the destination.
+
+*Expected Result:* The selected section should open the correct page.
+
+*Actual Result:* Incorrect navigation is reported for this issue; document the specific affected link and destination during reproduction.
+
+*Attachments / Evidence:* Add screenshots, screen recording, or relevant logs showing the issue. Evidence has not been attached here.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-51,,,,{},,0|i000ak:r,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,27/Nov/26 1:43 PM
+Incorrect navigation between account sections,TFP-250,10315,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,17/Nov/26 7:47 PM,01/Dec/26 10:55 PM,,27/Nov/26 1:49 PM,,0,,,,,"*Environment:* OS: Windows 10. Browser: Microsoft Edge.
+
+*Description:* Incorrect navigation between account sections.
+
+*Steps to Reproduce:*
+
+# Log in
+# open My Account
+# select each account section and observe the destination.
+
+*Expected Result:* Each selected section should open its corresponding page.
+
+*Actual Result:* Navigation between account sections redirects incorrectly, as reported in this issue.
+
+*Attachments / Evidence:* Add screenshots, screen recording, or relevant logs showing the issue. Evidence has not been attached here.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-51,,,,{},,0|i000ak:i,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,27/Nov/26 1:49 PM
+Missing account sections,TFP-249,10314,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,17/Nov/26 7:47 PM,01/Dec/26 10:55 PM,,17/Nov/26 11:05 PM,,0,,,,,"*Environment:* OS: Windows 10. Browser: Microsoft Edge.
+
+*Description:* Missing account sections.
+
+*Steps to Reproduce:*
+
+# Log in
+# open My Account and review the available sections.
+
+*Expected Result:* All available account sections should be displayed.
+
+*Actual Result:* One or more account sections are missing, as reported in this issue.
+
+*Attachments / Evidence:* Add screenshots, screen recording, or relevant logs showing the issue. Evidence has not been attached here.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-51,,,,{},,0|i000aj:,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,17/Nov/26 11:05 PM
+My Account page fails to load,TFP-248,10313,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,High,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,17/Nov/26 7:47 PM,01/Dec/26 10:55 PM,,27/Nov/26 2:35 PM,,0,,,,,"*Environment:* OS: Windows 10. Browser: Brave. (Confirm actual test environment if different.)
+
+*Description:* My Account page fails to load.
+
+*Steps to Reproduce:*
+
+# Open the website and log in
+# select My Account from the account menu and observe the page.
+
+*Expected Result:* My Account should load and display the available account management sections.
+
+*Actual Result:* The My Account page fails to load as reported in this issue.
+
+*Attachments / Evidence:* Add screenshots, screen recording, or relevant logs showing the issue. Evidence has not been attached here.",,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,,,,,,,,,,,,,,,,TFP-51,,,,{},,0|i000ak:9,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,27/Nov/26 2:35 PM
+when the user want to add The 2FA to his account with the QR code the QR code not appear,TFP-196,10259,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,15/Nov/26 12:07 AM,15/Nov/26 12:13 AM,,15/Nov/26 12:13 AM,,0,,,,,"Environment : Brave, Windows 10 pro , Google Authenticator (Iphone 7)
+
+Description : when the user want to add The 2FA to his account with the QR code the QR code not appear
+
+Steps to Reproduce : 1- Go to the Enable two-factor authentication 
+
+2- put your valid password 
+
+3- QR code and message are shown
+
+Expected Result : The user can scanned the QR code so he can The account is added to the app and a 6-digit code is generated.
+Date : 11/15/2026 
+
+Actual Result : QR code not appear.
+Attachments / Evidence
+
+!image-20261114-221206.png|width=271,alt=""image-20261114-221206.png""!",,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,,,,,,,,,,,,,,,,,15/Nov/26 12:12 AM;ug:1a216a06-5312-4bb8-a050-23a8588742e0;image-20261114-221206.png;https://aya5445010.atlassian.net/rest/api/3/attachment/content/10066,,,{},,0|i000ao:qx,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,15/Nov/26 12:13 AM
+User can not change the password for the exist account from connection and security,TFP-175,10238,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,High,Done,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,14/Nov/26 10:25 PM,14/Nov/26 11:40 PM,,14/Nov/26 10:25 PM,,0,,,,,"Environment : OS: Windows 10. Browser: Brave.
+
+Description : when the user try to change the password in Connection & Security page in an exist account the with valid date the page pop-up a message You are not allowed to change account passwords in demo databases
+
+Steps to Reproduce : 1 - open the Connection & Security page 
+
+2- fill the password and new and verify with valid data 
+
+Expected Result : A success message is displayed and the password is changed.
+
+Actual Result :You are not allowed to change account passwords in demo databases.
+Attachments / Evidence
+
+!image-20261114-203422.png|width=271,alt=""image-20261114-203422.png""!",,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,,,,,,,,,TFP-174,TFP-177,TFP-178,TFP-186,,,,,14/Nov/26 10:34 PM;ug:1a216a06-5312-4bb8-a050-23a8588742e0;image-20261114-203422.png;https://aya5445010.atlassian.net/rest/api/3/attachment/content/10065,,,{},,0|i000an:v,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,14/Nov/26 10:25 PM
+Home page is not consistant,TFP-172,10235,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Mayar Omar,712020:30486f2d-d095-42b9-8ca5-966a024dd9a4,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,14/Nov/26 9:14 PM,17/Nov/26 7:49 PM,,14/Nov/26 9:29 PM,,0,,,,,"h3.  STEPS TO REPRODUCE:
+
+1- Navigate to my account page
+
+2- Scroll down to the bottom
+
+3- Click the Home icon
+
+h3. EXPECTED RESULT:
+
+Their Home page is opened successfully
+
+h3. ACTUAL RESULT:
+
+the home page is empty
+
+h3. Attachement:
+
+!Recording #10.mp4|width=320,alt=""Recording #10.mp4""!",,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,,,,,,,,,,,,,TFP-168,TFP-44,,14/Nov/26 9:27 PM;6996881b-328a-4112-befd-84ea65b94200;Recording #10.mp4;https://aya5445010.atlassian.net/rest/api/3/attachment/content/10064,,,{},,0|i000ai:,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,14/Nov/26 9:29 PM
+Linkedin icon doesn't open odoo linkedin page,TFP-171,10234,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,14/Nov/26 9:14 PM,14/Nov/26 9:28 PM,,14/Nov/26 9:26 PM,,0,,,,,"h3.  STEPS TO REPRODUCE:
+
+1- Navigate to my account page
+
+2- Scroll down to the bottom
+
+3- Click onClick the Linkedin icon
+
+h3. EXPECTED RESULT:
+
+Their Linkedin page is opened successfully
+
+h3. ACTUAL RESULT:
+
+Nothing happens when clicking on Linkedin icon 
+
+h3. Attachement:
+
+!Recording #10.mp4|width=320,alt=""Recording #10.mp4""!",,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,,,,,,,,,,,,TFP-167,TFP-44,,,14/Nov/26 9:25 PM;6996881b-328a-4112-befd-84ea65b94200;Recording #10.mp4;https://aya5445010.atlassian.net/rest/api/3/attachment/content/10063,,,{},,0|i000ez:yi,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,14/Nov/26 9:26 PM
+X icon doesn't open odoo X page,TFP-170,10233,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,14/Nov/26 9:13 PM,14/Nov/26 9:28 PM,,14/Nov/26 9:23 PM,,0,,,,,"h3.  STEPS TO REPRODUCE:
+
+1- Navigate to my account page
+
+2- Scroll down to the bottom
+
+3- Click onClick the X icon
+
+h3. EXPECTED RESULT:
+
+Their Xpage is opened successfully
+
+h3. ACTUAL RESULT:
+
+Nothing happens when clicking on Xicon 
+
+h3. Attachement:
+
+!Recording #10.mp4|width=320,alt=""Recording #10.mp4""!",,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,,,,,,,,,,,,,TFP-44,,TFP-166,14/Nov/26 9:23 PM;6996881b-328a-4112-befd-84ea65b94200;Recording #10.mp4;https://aya5445010.atlassian.net/rest/api/3/attachment/content/10062,,,{},,0|i000ez:xi,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,14/Nov/26 9:23 PM
+Facebook icon does not of odoo facebook page,TFP-169,10232,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,14/Nov/26 9:10 PM,14/Nov/26 9:28 PM,,14/Nov/26 9:12 PM,,0,,,,,"h3.  STEPS TO REPRODUCE:
+
+1- Navigate to my account page
+
+2- Scroll down to the bottom
+
+3- Click onClick the *Facebook (*{{f}}*)* icon
+
+h3. EXPECTED RESULT:
+
+Their Facebook page is opened successfully
+
+h3. ACTUAL RESULT:
+
+Nothing happens when clicking on Facebook icon 
+
+h3. Attachement:
+
+!Recording #10.mp4|width=320,alt=""Recording #10.mp4""!",,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,,,,,,,,TFP-165,,,,,TFP-44,,,14/Nov/26 9:11 PM;6996881b-328a-4112-befd-84ea65b94200;Recording #10.mp4;https://aya5445010.atlassian.net/rest/api/3/attachment/content/10061,,,{},,0|i000ez:w,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,14/Nov/26 9:12 PM
+Legal link is not working,TFP-112,10143,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,03/Nov/26 6:41 PM,06/Nov/26 4:59 PM,,03/Nov/26 6:54 PM,,0,,,,,"*Description:* After clicking on Legal link the opened page is empty
+
+*Steps to Reproduce:*
+
+# 1- Navigate to my account page
+2- Scroll down to the bottom
+3- Click on Legal Link
+
+*Expected Result:*
+
+# Legal page is opened successfully.
+
+*Actual Result:*
+
+# Legal link stays in the same page we are in when clicking on it
+
+*Attachement:*
+
+!Legal.mp4|width=320,alt=""Legal.mp4""!",,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,,,,,,,,,,,,,TFP-44,TFP-106,,03/Nov/26 6:44 PM;6996881b-328a-4112-befd-84ea65b94200;Legal.mp4;https://aya5445010.atlassian.net/rest/api/3/attachment/content/10013,,,{},,0|i000dr:,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,03/Nov/26 6:54 PM
+Services link is not working,TFP-111,10142,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,03/Nov/26 6:24 PM,06/Nov/26 4:59 PM,,03/Nov/26 6:28 PM,,0,,,,,"*Description:* After clicking on Service link the opened page is empty
+
+*Steps to Reproduce:*
+
+# 1- Navigate to my account page
+2- Scroll down to the bottom
+3- Click on Service Link
+
+*Expected Result:*
+
+# Service page is opened successfully.
+
+*Actual Result:*
+
+# Service link stays in the same page we are in when clicking on it
+
+*Attachement:*
+
+!Recording #7 (e13d95b0-03bd-4676-82f3-3fd1c35a137c).mp4|width=320,alt=""Recording #7.mp4""!",,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,,,,,,,,,,,,,TFP-105,TFP-44,,03/Nov/26 6:28 PM;6996881b-328a-4112-befd-84ea65b94200;Recording #7 (e13d95b0-03bd-4676-82f3-3fd1c35a137c).mp4;https://aya5445010.atlassian.net/rest/api/3/attachment/content/10012,,,{},,0|i000dl:,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,03/Nov/26 6:28 PM
+Products link is not working,TFP-110,10141,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,03/Nov/26 6:04 PM,06/Nov/26 4:58 PM,,03/Nov/26 6:14 PM,,0,,,,,"*Description:* After clicking on products link the opened page is empty
+
+*Steps to Reproduce:*
+
+# 1- Navigate to my account page
+2- Scroll down to the bottom
+3- Click on products Link
+
+*Expected Result:*
+
+# products page is opened successfully.
+
+*Actual Result:*
+
+# products link stays in the same page we are in when clicking on it
+
+*Attachement:*
+
+!Recording #6.mp4|width=320,alt=""Recording #6.mp4""!",,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,,,,,,,,,,,,,TFP-44,TFP-104,,03/Nov/26 6:06 PM;6996881b-328a-4112-befd-84ea65b94200;Recording #6.mp4;https://aya5445010.atlassian.net/rest/api/3/attachment/content/10010,,,{},,0|i000de:,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,03/Nov/26 6:14 PM
+About us link is not working,TFP-109,10140,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,03/Nov/26 5:49 PM,06/Nov/26 4:58 PM,,03/Nov/26 5:54 PM,,0,,,,,"*Description:* After clicking on About us link the opened page is empty
+
+*Steps to Reproduce:*
+
+# 1- Navigate to my account page
+2- Scroll down to the bottom
+3- Click on About us Link
+
+*Expected Result:*
+
+ About us page is opened successfully.
+
+*Actual Result:*
+
+About us link stays in the same page we are in when clicking on it
+
+*Attachement:*
+
+!Recording #5.mp4|width=320,alt=""Recording #5.mp4""!",,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,,,,,,,,,,,,,TFP-103,TFP-44,,03/Nov/26 6:03 PM;6996881b-328a-4112-befd-84ea65b94200;Recording #5.mp4;https://aya5445010.atlassian.net/rest/api/3/attachment/content/10009,,,{},,0|i000d7:,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,03/Nov/26 5:54 PM
+The home page is empty,TFP-108,10139,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,03/Nov/26 5:38 PM,06/Nov/26 4:58 PM,,03/Nov/26 5:45 PM,,0,,,,,"*Description:* After clicking on Home link the opened page is empty
+
+*Steps to Reproduce:*
+
+# 1- Navigate to my account page
+2- Scroll down to the bottom
+3- Click on Home Link
+
+*Expected Result:*
+
+ Home page is opened successfully.
+
+*Actual Result:*
+
+The opened page is empty
+
+*Attachments:*
+
+!image-20261103-154200.png|width=310,alt=""image-20261103-154200.png""!",,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,,,,,,,,,,,,,,,TFP-102,03/Nov/26 5:42 PM;6996881b-328a-4112-befd-84ea65b94200;image-20261103-154200.png;https://aya5445010.atlassian.net/rest/api/3/attachment/content/10008,,,{},,0|i000d0:,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,03/Nov/26 5:45 PM
+No confirmation email is received after sending the Contact Us form,TFP-98,10129,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,28/Oct/26 7:13 PM,15/Nov/26 5:05 PM,,15/Nov/26 5:05 PM,,0,,,,,"*Environment:* OS: Windows 10. Browser: Brave.
+
+*Description:* After a request is sent from the Contact Us form, the user does not receive a confirmation email saying the request was received.
+
+*Steps to Reproduce:*
+
+# Go to the Contact Us page.
+# Fill in all the required fields, using an email address you can access.
+# Click the ""Send message"" button and confirm the message was sent.
+# Check the inbox (and spam folder) of that email address.
+
+*Expected Result:* The user receives an email confirming the request was received, saying we will respond within 1-2 business days.
+
+*Actual Result:* No confirmation email is received.
+
+*Email used / time of submission:* (add here for the developers)
+
+*Attachments / Evidence:*
+
+!image-20261028-161945.png|width=267,alt=""image-20261028-161945.png""!
+
+!image-20261028-162010.png|width=267,alt=""image-20261028-162010.png""!
+
+!image-20261028-162116.png|width=267,alt=""image-20261028-162116.png""!",,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,,,,,,,,,TFP-84,,,,,,,,28/Oct/26 7:21 PM;ug:1a216a06-5312-4bb8-a050-23a8588742e0;image-20261028-161945.png;https://aya5445010.atlassian.net/rest/api/3/attachment/content/10005,28/Oct/26 7:21 PM;ug:1a216a06-5312-4bb8-a050-23a8588742e0;image-20261028-162010.png;https://aya5445010.atlassian.net/rest/api/3/attachment/content/10006,28/Oct/26 7:21 PM;ug:1a216a06-5312-4bb8-a050-23a8588742e0;image-20261028-162116.png;https://aya5445010.atlassian.net/rest/api/3/attachment/content/10007,{},,0|i0001m:uzzzxi,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,15/Nov/26 5:05 PM
+Contact Us form accepts a phone number without the country code,TFP-97,10128,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,28/Oct/26 6:44 PM,15/Nov/26 5:05 PM,,15/Nov/26 5:05 PM,,0,,,,,"*Environment:* OS: Windows 10. Browser: Google Chrome.
+
+*Description:* The Contact Us form accepts a phone number entered without the country code, and the message is sent with no validation error.
+
+*Steps to Reproduce:*
+
+# Go to the Contact Us page.
+# Fill in all the required fields with valid data.
+# Enter a phone number without the country code (for example, 01000000000).
+# Click the ""Send message"" button.
+
+*Expected Result:* The system shows a validation error asking the user to enter the phone number with the country code, and no message is submitted. (Based on the requirement that the phone number must include the country code.)
+
+*Actual Result:* The message is sent with no issue and no validation error is shown.
+
+*Attachments / Evidence*
+
+!image-20261028-154712.png|width=267,alt=""image-20261028-154712.png""!
+
+!image-20261028-154737.png|width=267,alt=""image-20261028-154737.png""!",,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,,,,,,,,,TFP-72,,,,,,,,28/Oct/26 6:47 PM;ug:1a216a06-5312-4bb8-a050-23a8588742e0;image-20261028-154712.png;https://aya5445010.atlassian.net/rest/api/3/attachment/content/10004,28/Oct/26 6:47 PM;ug:1a216a06-5312-4bb8-a050-23a8588742e0;image-20261028-154737.png;https://aya5445010.atlassian.net/rest/api/3/attachment/content/10003,,{},,0|i0001m:uzyi,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,15/Nov/26 5:05 PM
+Contact Us form accepts spaces-only values in the required fields,TFP-96,10127,Bug,Done,TFP,Testing_Final_Project,software,aya mohsen,712020:6f898bd2-47ae-46ca-887a-7ba3b4ce64dd,,Medium,Done,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,28/Oct/26 6:22 PM,15/Nov/26 5:05 PM,,15/Nov/26 5:05 PM,,0,,,,,"*Environment:* OS: Windows 10. Browser: Google Chrome.
+
+*Description:* The Contact Us form accepts spaces instead of real text. When spaces are entered in every field, the form asks only for the email. After a valid email is entered, the request is sent with the other fields containing only spaces.
+
+*Steps to Reproduce:*
+
+# Go to the Contact Us page.
+# Enter only spaces in every field.
+# Click the ""Send message"" button. Only the email field is flagged.
+# Enter a valid email (for example, test.user@example.com) and click ""Send message"" again.
+
+*Expected Result:* Required-field validation appears for every field that contains only spaces, and no message is submitted.
+
+*Actual Result:* Only the email field is flagged. After a valid email is entered, the request is sent with no validation on the other fields.
+
+*Attachments / Evidence*
+
+!image-20261028-153345.png|width=267,alt=""image-20261028-153345.png""!
+
+!image-20261028-153351.png|width=267,alt=""image-20261028-153351.png""!
+
+!image-20261028-153407.png|width=267,alt=""image-20261028-153407.png""!",,Adham Tarek Salah,712020:8a1214fd-578c-451f-816d-e3a0047d621e,,,,,,,,,TFP-81,,,,,,,,28/Oct/26 6:35 PM;ug:1a216a06-5312-4bb8-a050-23a8588742e0;image-20261028-153345.png;https://aya5445010.atlassian.net/rest/api/3/attachment/content/10000,28/Oct/26 6:35 PM;ug:1a216a06-5312-4bb8-a050-23a8588742e0;image-20261028-153351.png;https://aya5445010.atlassian.net/rest/api/3/attachment/content/10002,28/Oct/26 6:35 PM;ug:1a216a06-5312-4bb8-a050-23a8588742e0;image-20261028-153407.png;https://aya5445010.atlassian.net/rest/api/3/attachment/content/10001,{},,0|i0001m:uzwi,TFP Sprint 1,,,,,,,10077,TFP-46,Customer Page ,Done,15/Nov/26 5:05 PM
