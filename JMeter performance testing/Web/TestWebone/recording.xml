@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testResults version="1.2">
+
+<httpSample t="948" it="0" lt="946" ct="712" ts="1796164351664" s="false" lb="TR-open the-1" rc="500" rm="Internal Server Error" tn="" dt="text" de="utf-8" by="281" sc="1" ec="1" ng="0" na="0" hn="DESKTOP-JK8KB8N">
+  <responseHeader class="java.lang.String">HTTP/1.1 500 Internal Server Error
+Date: Tue, 01 Dec 2026 22:32:31 GMT
+Content-Type: text/plain; charset=utf-8
+Content-Length: 26
+Connection: close
+Request-Id: dc7klvra6qt9uedkpdhg
+Sane-Time-Millis: 1796164351485
+X-Content-Type-Options: nosniff
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Site: none
+Accept-Language: en-US,en;q=0.9,ar;q=0.8
+Content-Encoding: gzip
+Pragma: no-cache
+Authorization: Bearer MzEzNzM5MzYzMTM1MzIzOTM2MzQzNTMwMzh8RjNDQTI3RDAxRjg1NEQyNzRGNkRDMEM5QzA3RDhGODk3QjU1NTkwQjAyQjAwMEQyOUJBQUE3QThEOERFMTlGRkU1RUI5NkMzMzA5QkYxRjVDMUM2ODVDNUUxQ0VDMkQ3QUQxNTk4RTY2NTY4MkJBOTBDODM0QUI0M0E5MUZCMEN8QjJBNkVEMDdGN0UwNzQ4QzZFQzAxQ0ZBQTUzNUVEMzU1RjUyMkNGNTMzQTNGMTlFRDIyMTkwRkYxQkU4NTRERA==
+Host: sync-v2.brave.com
+Content-Type: application/octet-stream
+Cache-Control: no-cache
+BraveServiceKey: qztbjzBqJueQZLFkwTTJrieu8Vw3789u
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Chrome WIN 158.1.100.59 (80c75da68097f674d782368eae87463b89d1720e) channel(stable)
+Sec-Fetch-Dest: empty
+Content-Length: 664
+</requestHeader>
+  <responseData class="java.lang.String">Create gzip reader failed
+</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String"></cookies>
+  <method class="java.lang.String">POST</method>
+  <queryString class="java.lang.String">&#x1f;�&#x8;&#x0;&#x0;&#x0;&#x0;&#x0;&#x0;&#x0;��q2r4su10w3w507�p6su60tvst456uu16U0u352rv356v4v3�tu122�4ps3tr�05qqQpH*J,K�K��&#x15;H�`�Z�.�$� �h�����$�5�л%�2&#x18;&#x18;&#x18;&#x18;��@�
+&#xc;&#x1a;&#xc;&#x6;&#xc;&#x16;&#xc;&#xe;&#xc;F
+&#x1c;ǖ1	q&#x1d;��y&#x17;N&#x15;&#x1b;�1	q���b�Q\*�&#x7f;f&#x16;��u��#�T|��(�u�ߖY8m9��.��&#x0;&#x7;XTܻ!D@�ɩ&quot;&#x4;T��&apos;���A&amp;&#x2;*�&#x7f;g&#x12;�zr�垝���h&#xb;+&#x1;3��3&#xb;q&#x1d;��s7Jx0&quot;�����&#x19;��r&#x12;P�f&#xb;�&#x10;צ�_�6�r��B\��&#x7f;_�3^&#x1e;�!d˔nI&#x2;*��S!&#x14;sݚB\�ڟO;��&#x1d;]&#x13;	�ܩU�B\_:7�N�/�&#x11;0c�MW&#x2;*^�&#xc;&apos;���+�&#x10;WۇO8B݁��Ǌ�0H��G�&#xb;$&#x10;�$�����&quot;q��Y�Q�A�!�!�+�47��$?;5/�I�&#x11;&#x0;&#xd;�p�&amp;&#x4;&#x0;&#x0;</queryString>
+  <java.net.URL>https://sync-v2.brave.com/v2/command/?client=Chromium&amp;client_id=d83r1czIXyP%2BK4M1IP5GRQ%3D%3D</java.net.URL>
+</httpSample>
+<httpSample t="439" it="0" lt="0" ct="247" ts="1796164360764" s="true" lb="TR-open-home-page-2" rc="304" rm="Not Modified" tn="" dt="" de="" by="184" sc="1" ec="0" ng="0" na="0" hn="DESKTOP-JK8KB8N">
+  <responseHeader class="java.lang.String">HTTP/1.1 304 Not Modified
+Date: Tue, 01 Dec 2026 22:32:40 GMT
+Expires: Tue, 01 Dec 2026 22:32:50 GMT
+Age: 0
+ETag: &quot;cET1bQ&quot;
+Cache-Control: public, max-age=10
+Connection: close
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: navigate
+If-None-Match: &quot;cET1bQ&quot;
+Sec-Fetch-Site: none
+Accept-Language: en-US,en;q=0.9
+Sec-Fetch-User: ?1
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8
+Sec-GPC: 1
+sec-ch-ua: &quot;Chromium&quot;;v=&quot;158&quot;, &quot;Not.A/Brand&quot;;v=&quot;24&quot;, &quot;Brave&quot;;v=&quot;158&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Host: www.demoblaze.com
+Upgrade-Insecure-Requests: 1
+Cache-Control: max-age=0
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+Sec-Fetch-Dest: document
+</requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String">user=e64669aa-bced-0fbe-1af0-f9b05c570f75</cookies>
+  <method class="java.lang.String">GET</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>https://www.demoblaze.com/</java.net.URL>
+</httpSample>
+<httpSample t="327" it="0" lt="0" ct="134" ts="1796164362084" s="true" lb="TR-open-home-page-15" rc="304" rm="Not Modified" tn="" dt="" de="" by="184" sc="1" ec="0" ng="0" na="0" hn="DESKTOP-JK8KB8N">
+  <responseHeader class="java.lang.String">HTTP/1.1 304 Not Modified
+Date: Tue, 01 Dec 2026 22:32:41 GMT
+Expires: Tue, 01 Dec 2026 22:32:51 GMT
+Age: 0
+ETag: &quot;cET1bQ&quot;
+Cache-Control: public, max-age=10
+Connection: close
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: cors
+Referer: https://www.demoblaze.com/css/latofonts.css
+If-None-Match: &quot;cET1bQ&quot;
+Sec-Fetch-Site: same-origin
+Accept-Language: en-US,en;q=0.9
+Origin: https://www.demoblaze.com
+Accept: */*
+Sec-GPC: 1
+sec-ch-ua: &quot;Chromium&quot;;v=&quot;158&quot;, &quot;Not.A/Brand&quot;;v=&quot;24&quot;, &quot;Brave&quot;;v=&quot;158&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Host: www.demoblaze.com
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+Sec-Fetch-Dest: font
+</requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String">user=e64669aa-bced-0fbe-1af0-f9b05c570f75</cookies>
+  <method class="java.lang.String">GET</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>https://www.demoblaze.com/css/fonts/Lato-Regular.woff2</java.net.URL>
+</httpSample>
+<httpSample t="330" it="0" lt="0" ct="138" ts="1796164362649" s="true" lb="TR-open-home-page-19" rc="304" rm="Not Modified" tn="" dt="" de="" by="184" sc="1" ec="0" ng="0" na="0" hn="DESKTOP-JK8KB8N">
+  <responseHeader class="java.lang.String">HTTP/1.1 304 Not Modified
+Date: Tue, 01 Dec 2026 22:32:41 GMT
+Expires: Tue, 01 Dec 2026 22:32:51 GMT
+Age: 0
+ETag: &quot;cET1bQ&quot;
+Cache-Control: public, max-age=10
+Connection: close
+</responseHeader>
+  <requestHeader class="java.lang.String">Connection: close
+Sec-Fetch-Mode: cors
+Referer: https://www.demoblaze.com/
+If-None-Match: &quot;cET1bQ&quot;
+Sec-Fetch-Site: same-origin
+Accept-Language: en-US,en;q=0.9
+Accept: application/json, text/javascript, */*; q=0.01
+Sec-GPC: 1
+sec-ch-ua: &quot;Chromium&quot;;v=&quot;158&quot;, &quot;Not.A/Brand&quot;;v=&quot;24&quot;, &quot;Brave&quot;;v=&quot;158&quot;
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: &quot;Windows&quot;
+Host: www.demoblaze.com
+X-Requested-With: XMLHttpRequest
+Accept-Encoding: gzip, deflate, br, zstd
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+Sec-Fetch-Dest: empty
+</requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <cookies class="java.lang.String">user=e64669aa-bced-0fbe-1af0-f9b05c570f75</cookies>
+  <method class="java.lang.String">GET</method>
+  <queryString class="java.lang.String"></queryString>
+  <java.net.URL>https://www.demoblaze.com/config.json</java.net.URL>
+</httpSample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="media.fcai19-8.fna.whatsapp.net:443" rc="" rm="(certificate_unknown) Received fatal alert: certificate_unknown&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1312" sc="1" ec="1" ng="0" na="0" hn="DESKTOP-JK8KB8N">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT media.fcai19-8.fna.whatsapp.net:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+<sample t="0" it="0" lt="0" ct="0" ts="0" s="false" lb="media.fcai19-8.fna.whatsapp.net:443" rc="" rm="An established connection was aborted by the software in your host machine&#xa;**ensure browser is set to accept the JMeter proxy certificate**" tn="" dt="" de="" by="1767" sc="1" ec="1" ng="0" na="0" hn="DESKTOP-JK8KB8N">
+  <responseHeader class="java.lang.String"></responseHeader>
+  <requestHeader class="java.lang.String"></requestHeader>
+  <responseData class="java.lang.String">Non-TEXT response data, cannot record: ()</responseData>
+  <responseFile class="java.lang.String"></responseFile>
+  <samplerData class="java.lang.String">CONNECT media.fcai19-8.fna.whatsapp.net:443 HTTP/1.1&#xd;
+</samplerData>
+</sample>
+
+</testResults>
