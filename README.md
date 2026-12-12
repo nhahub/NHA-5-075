@@ -1,4 +1,4 @@
-# TFP: Odoo Testing Project (Manual + API + Automation)
+# TFP: Odoo Testing Project (Manual + API + Automation + performance )
 
 Final project for the DEPI software testing track: manual test design and execution for Odoo, plus a Selenium + TestNG automation suite that covers the same modules.
 
@@ -18,7 +18,7 @@ Manual test cases live in Jira. This repository holds the automation code.
 | Test framework | TestNG 7.12.0 |
 | Build | Maven (Surefire 3.5.4) |
 | Browsers | Edge (default), Chrome, Chrome headless, Firefox |
-| Application under test | Odoo demo (`https://demo.odoo.com`) |
+| Application under test | Odoo demo (`https://demo.odoo.com](https://master.odoo.com/saas_master/demo/`) |
 
 ## Project structure
 
